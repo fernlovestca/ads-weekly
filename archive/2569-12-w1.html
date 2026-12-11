@@ -1,0 +1,1313 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ads Dashboard · December 2026 · Week 1 · Weekly + Monthly Summary</title>
+<meta name="description" content="แดชบอร์ดผลโฆษณาเดือนธันวาคม 2569 สัปดาห์ที่ 1 รวมรายสัปดาห์และรายเดือนไว้ในไฟล์เดียว · Website WPC · Shopee LUCK · IG ATELIER">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="theme-color" content="#EEF2F9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1B2430" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ads Dashboard · ธันวาคม 2569 · สัปดาห์ที่ 1 · WPC · LUCK · ATELIER">
+<meta property="og:description" content="สัปดาห์ที่ 1 · ค่าโฆษณาสะสม ฿6,790.94 · Shopee LUCK ROAS 2.60 จาก 10 ออเดอร์ · Google Ads CTR 7.25% คนกดปุ่ม LINE 38 ครั้ง · IG ATELIER ดูแลนดิ้งเพจ 1,766 ครั้ง">
+<meta property="og:locale" content="th_TH">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ads Dashboard · ธันวาคม 2569 · สัปดาห์ที่ 1 · WPC · LUCK · ATELIER">
+<meta name="twitter:description" content="สัปดาห์ที่ 1 · ค่าโฆษณาสะสม ฿6,790.94 · Shopee LUCK ROAS 2.60 · Google Ads คนกดปุ่ม LINE 38 ครั้ง">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231F3864'/%3E%3Crect x='7' y='17' width='4.5' height='9' rx='1.4' fill='%238FAADC'/%3E%3Crect x='13.8' y='11' width='4.5' height='15' rx='1.4' fill='%23ffffff'/%3E%3Crect x='20.6' y='6' width='4.5' height='20' rx='1.4' fill='%232E9E5B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1F3864;--blue:#2E5496;--accent:#4472C4;--sky:#8FAADC;
+  --bg:#EEF2F9;--card:#fff;--ink:#1B2430;--muted:#6B7688;--line:#E4EAF3;
+  --green:#2E9E5B;--greenbg:#EAF3EC;--amber:#C98A12;--amberbg:#FFF7E8;--red:#DB4A4A;--redbg:#FDECEC;
+  --luck:#2E5496;--wpc:#5B4BA8;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Prompt','Tahoma',sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding:20px 14px 48px;-webkit-text-size-adjust:100%}
+.wrap{max-width:1080px;margin:0 auto}
+svg.ic{width:1em;height:1em;display:inline-block;vertical-align:-0.12em;flex-shrink:0}
+
+/* ---------- header ---------- */
+.top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:14px;padding:0 4px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--navy);font-size:15.5px}
+.brand .bi{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--blue),var(--navy));color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px}
+.brand small{display:block;font-weight:500;color:var(--muted);font-size:12px;line-height:1.3}
+.topright{font-size:12.5px;color:var(--muted);text-align:right}
+
+/* ---------- tabs ---------- */
+.tabs{display:flex;gap:6px;background:#fff;border-radius:16px;padding:7px;margin-bottom:16px;box-shadow:0 2px 10px rgba(31,56,100,.07);overflow-x:auto}
+.tab{flex:1;min-width:150px;border:0;background:transparent;font-family:inherit;font-size:13.5px;font-weight:600;color:var(--muted);padding:11px 12px;border-radius:11px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;transition:.15s}
+.tab:hover{background:#F4F7FC;color:var(--navy)}
+.tab.on{background:var(--navy);color:#fff}
+.tab .num{font-size:11px;opacity:.8;font-weight:500}
+
+/* ---------- week selector ---------- */
+.wsel{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+.wbtn{border:1px solid var(--line);background:#fff;font-family:inherit;border-radius:13px;padding:10px 15px;cursor:pointer;text-align:left;transition:.15s;flex:1;min-width:180px}
+.wbtn:hover{border-color:var(--sky)}
+.wbtn .wt{font-size:13.5px;font-weight:700;color:var(--navy)}
+.wbtn .wr{font-size:11.5px;color:var(--muted);margin-top:1px}
+.wbtn.on{background:var(--navy);border-color:var(--navy)}
+.wbtn.on .wt,.wbtn.on .wr{color:#fff}
+.wbtn.on .wr{opacity:.78}
+
+/* ---------- business group ---------- */
+.biz{margin-bottom:20px}
+.bizhead{display:flex;align-items:center;gap:11px;padding:0 4px 9px}
+.bizdot{width:9px;height:9px;border-radius:50%;flex-shrink:0}
+.bizname{font-size:16.5px;font-weight:800;color:var(--navy);letter-spacing:-.2px}
+.bizsub{font-size:12px;color:var(--muted);margin-left:auto;text-align:right}
+
+/* ---------- channel card ---------- */
+.ch{background:var(--card);border-radius:16px;box-shadow:0 2px 10px rgba(31,56,100,.07);margin-bottom:13px;overflow:hidden}
+.chhead{display:flex;align-items:center;gap:11px;padding:15px 18px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.chicon{width:32px;height:32px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:15px;flex-shrink:0}
+.chname{font-size:14.5px;font-weight:700;color:var(--navy);line-height:1.25}
+.chname small{display:block;font-weight:500;font-size:11.5px;color:var(--muted)}
+.chtag{margin-left:auto;font-size:11px;font-weight:700;padding:4px 11px;border-radius:20px;white-space:nowrap}
+.tg-ok{background:var(--greenbg);color:#24713F}
+.tg-wt{background:var(--amberbg);color:#8A5E07}
+.tg-bd{background:var(--redbg);color:#A33}
+
+/* ---------- kpi row ---------- */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:1px;background:var(--line)}
+.kpi{background:#fff;padding:13px 15px}
+.kpi .kl{font-size:11.5px;color:var(--muted);font-weight:500;line-height:1.3;min-height:30px}
+.kpi .kv{font-size:21px;font-weight:800;color:var(--navy);letter-spacing:-.4px;line-height:1.15;margin-top:2px}
+.kpi .kv.na{color:#C3CDDD;font-weight:600;font-size:17px}
+
+/* ---------- delta ---------- */
+.dl{display:inline-flex;align-items:baseline;gap:3px;font-size:11.5px;font-weight:700;margin-top:3px}
+.dl.up{color:var(--green)}.dl.dn{color:var(--red)}.dl.nt{color:#8894A8}
+.dl .from{font-weight:500;color:#9AA5B5;font-size:10.5px}
+.dl.first{color:#A9B3C2;font-weight:500}
+
+/* ---------- table ---------- */
+.sec{padding:15px 18px 17px;border-top:1px solid var(--line)}
+.sh{font-size:13.5px;font-weight:700;color:var(--navy);display:flex;align-items:center;gap:8px}
+.ss{font-size:11.5px;color:var(--muted);margin:2px 0 10px;line-height:1.5}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:10px;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:12.5px;min-width:520px}
+thead th{background:#F4F7FC;color:var(--navy);font-weight:700;text-align:right;padding:9px 11px;white-space:nowrap;border-bottom:1px solid var(--line);font-size:11.5px}
+thead th:first-child{text-align:left}
+tbody td{padding:9px 11px;text-align:right;border-bottom:1px solid #F1F5FA;vertical-align:top;white-space:nowrap}
+tbody td:first-child{text-align:left;white-space:normal;font-weight:600;color:var(--navy);min-width:130px}
+tbody tr:last-child td{border-bottom:none}
+tbody tr.tot td{background:#F7F9FD;font-weight:700;color:var(--navy)}
+.mcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(212px,1fr));gap:11px;margin-bottom:4px}
+.mc2{background:#F7F9FD;border-left:4px solid var(--mc);border-radius:0 13px 13px 0;padding:14px 16px 15px}
+.mc2 .l{font-size:12.5px;font-weight:700;color:var(--navy)}
+.mc2 .v{font-size:25px;font-weight:800;color:var(--mc);letter-spacing:-.7px;line-height:1.15;margin-top:5px}
+.mc2 .p{font-size:11.5px;font-weight:700;color:var(--mc);margin-top:3px}
+.mbar{height:7px;border-radius:5px;background:#E8EDF6;margin-top:9px;overflow:hidden}
+.mbar i{display:block;height:100%;border-radius:5px;background:var(--mc)}
+tbody tr.wait td{background:#FBFCFE;color:#AFB9C8}
+tbody tr.wait td b{color:#AFB9C8;font-weight:600}
+tbody tr.grp td{background:#FAFBFE;font-weight:700;color:#5A6B86;font-size:11.5px;letter-spacing:.2px}
+tbody tr.grp td:first-child{color:#5A6B86}
+td .sub,th .sub{display:block;font-size:10.5px;font-weight:500;color:var(--muted);margin-top:1px}
+th .sub{font-size:10px;color:#93A0B3}
+.pill{display:inline-block;font-size:9.5px;font-weight:700;padding:1px 7px;border-radius:20px;background:#EEF2F9;color:#5A6B86;margin-left:5px;vertical-align:1px}
+.pill.new{background:#EAF3EC;color:#24713F}
+.pill.old{background:#FFF7E8;color:#8A5E07}
+
+/* ---------- notes ---------- */
+.note{font-size:12.5px;line-height:1.65;color:#3E4A5C;background:#F7F9FD;border-left:3px solid var(--sky);border-radius:0 9px 9px 0;padding:10px 14px;margin-top:11px}
+.note b{color:inherit;font-weight:inherit}
+.kpinote b,.ss b,.apwhy b,.apres b,.foot b,.chg b{font-weight:inherit;color:inherit}
+.note.warn{background:var(--amberbg);border-left-color:var(--amber);color:#6E552A}
+.note.warn b{color:#8A5E07}
+.note.good{background:var(--greenbg);border-left-color:var(--green);color:#2C5738}
+.note.good b{color:#1F5F35}
+.note.bad{background:var(--redbg);border-left-color:var(--red);color:#7A3030}
+.note.bad b{color:#A33}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin-top:9px;padding-left:2px}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+
+/* ---------- calendar ---------- */
+.cal{background:#fff;border-radius:16px;box-shadow:0 2px 10px rgba(31,56,100,.07);padding:17px 18px 19px;margin-bottom:16px}
+.calgrid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:11px}
+.cdow{font-size:10.5px;font-weight:700;color:var(--muted);text-align:center;padding-bottom:3px}
+.cday{border:1px solid var(--line);border-radius:9px;min-height:62px;padding:5px 6px;font-size:11px;position:relative;background:#fff}
+.cday.off{background:#FAFBFD;color:#C3CDDD;border-style:dashed}
+.cday .dn{font-size:11px;font-weight:700;color:var(--navy)}
+.cday.off .dn{color:#C3CDDD}
+.cday .ev{font-size:9.5px;line-height:1.35;margin-top:3px;padding:2px 4px;border-radius:5px;font-weight:600}
+.cday .ev.g{background:#EDE9FA;color:#4A3C94}
+.cday .ev.s{background:#E6EEFA;color:#1F3864}
+.cday .ev.x{background:var(--redbg);color:#A33}
+.cday .ev.m{background:#FFF1DB;color:#8A5E07}
+.cday .ev.n{background:var(--greenbg);color:#24713F}
+.callg{display:flex;gap:14px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin-top:12px}
+.callg span{display:inline-flex;align-items:center;gap:5px}
+.callg i{width:10px;height:10px;border-radius:3px;display:inline-block}
+
+/* ---------- checklist ---------- */
+.ckbar{display:flex;align-items:center;gap:13px;background:#fff;border-radius:14px;padding:13px 17px;margin-bottom:13px;box-shadow:0 2px 10px rgba(31,56,100,.07);flex-wrap:wrap}
+.ckbar .big{font-size:24px;font-weight:800;color:var(--navy)}
+.ckbar .lbl{font-size:12.5px;color:var(--muted)}
+.bar{flex:1;min-width:150px;height:9px;border-radius:9px;background:#EDF1F8;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--green),#53B97A);border-radius:9px;transition:width .4s}
+.ckgrp{margin-bottom:17px}
+.ckgh{font-size:13px;font-weight:700;color:var(--navy);padding:0 4px 8px;display:flex;align-items:center;gap:8px}
+.ck{background:#fff;border-radius:13px;box-shadow:0 2px 8px rgba(31,56,100,.06);padding:13px 16px;margin-bottom:9px;display:flex;gap:13px;align-items:flex-start}
+.ck input{width:19px;height:19px;margin-top:2px;flex-shrink:0;accent-color:var(--green);cursor:pointer}
+.ck .body{flex:1;min-width:0}
+.ck .t{font-size:13.5px;font-weight:700;color:var(--navy);line-height:1.4}
+.ck .t.done{text-decoration:line-through;color:#9AA5B5}
+.ck .d{font-size:12px;color:#4A5563;margin-top:4px;line-height:1.6}
+.ck .meta{display:flex;gap:7px;flex-wrap:wrap;margin-top:7px}
+.badge{font-size:10px;font-weight:700;padding:3px 9px;border-radius:20px;white-space:nowrap}
+.b-done{background:var(--greenbg);color:#24713F}
+.b-open{background:var(--amberbg);color:#8A5E07}
+.b-late{background:var(--redbg);color:#A33}
+.b-info{background:#EEF2F9;color:#5A6B86}
+.ck details{margin-top:8px}
+.ck summary{font-size:11.5px;font-weight:700;color:var(--blue);cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:5px}
+.ck summary::-webkit-details-marker{display:none}
+.ck summary:before{content:"▸";transition:.2s;display:inline-block}
+.ck details[open] summary:before{transform:rotate(90deg)}
+.ck .dd{font-size:12px;color:#4A5563;line-height:1.65;margin-top:7px;padding:9px 13px;background:#F7F9FD;border-radius:9px}
+.ck .dd b{color:var(--navy)}
+
+/* ---------- month tab ---------- */
+.mcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-bottom:16px}
+.mc{background:#fff;border-radius:15px;padding:16px 17px;box-shadow:0 2px 10px rgba(31,56,100,.07);border-top:3px solid var(--blue)}
+.mc .ml{font-size:12px;color:var(--muted);font-weight:500}
+.mc .mv{font-size:28px;font-weight:800;color:var(--navy);letter-spacing:-.8px;margin-top:3px;line-height:1.1}
+.mc .mv small{font-size:15px;font-weight:700}
+.mc .ms{font-size:11.5px;color:var(--muted);margin-top:5px;line-height:1.5}
+.card{background:#fff;border-radius:16px;box-shadow:0 2px 10px rgba(31,56,100,.07);padding:17px 18px 19px;margin-bottom:14px}
+.pbar{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.pbar .pn{width:150px;font-size:12.5px;font-weight:600;color:var(--navy);flex-shrink:0}
+.pbar .track{flex:1;background:#EEF2F9;border-radius:8px;height:28px;display:flex;align-items:center}
+.pbar .fill{height:100%;border-radius:8px;display:flex;align-items:center;justify-content:flex-end;padding-right:9px;color:#fff;font-size:11px;font-weight:700;white-space:nowrap;min-width:72px}
+.foot{font-size:11.5px;color:var(--muted);line-height:1.7;padding:4px 2px 0}
+.foot b{color:var(--navy)}
+.pane{display:none}
+.pane.on{display:block}
+@media(max-width:700px){
+  .pbar .pn{width:98px;font-size:11.5px}
+  .kpi .kv{font-size:18px}
+  .bizsub{margin-left:0;width:100%;text-align:left}
+  .calgrid{gap:3px}.cday{min-height:52px;padding:3px 4px}
+  .tab{min-width:118px;font-size:12.5px;padding:10px 8px}
+  .mc .mv{font-size:23px}
+}
+
+/* ---------- platform sub-tabs ---------- */
+.csel{display:flex;gap:7px;margin-bottom:15px;flex-wrap:wrap}
+.cbtn{border:1px solid var(--line);background:#fff;font-family:inherit;font-size:12.5px;font-weight:600;color:var(--muted);border-radius:11px;padding:9px 10px;white-space:nowrap;cursor:pointer;display:inline-flex;align-items:center;gap:7px;transition:.15s;flex:1;min-width:145px;justify-content:center}
+.cbtn:hover{border-color:var(--cc);color:var(--cc)}
+.cbtn.on{background:var(--cc);border-color:var(--cc);color:#fff}
+.cbtn.msum{flex:1;min-width:145px}
+@media(max-width:700px){.cbtn.msum{flex:1 1 100%}}
+
+/* ---------- monthly hero ---------- */
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px;margin-bottom:15px}
+.hc{background:#fff;border-radius:16px;padding:18px 19px 19px;box-shadow:0 2px 10px rgba(31,56,100,.07);border-top:4px solid var(--hc);position:relative}
+.hc .hl{font-size:12.5px;color:var(--muted);font-weight:600}
+.hc .hv{font-size:32px;font-weight:800;color:var(--hc);letter-spacing:-1px;line-height:1.1;margin-top:5px}
+.hc .hs{font-size:11.5px;color:var(--muted);margin-top:7px;line-height:1.55}
+
+/* ---------- weekly / daily sales bars ---------- */
+.wsales{margin-top:12px}
+.wrow{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.wrow .wn{width:150px;flex-shrink:0;font-size:12.5px;font-weight:700;color:var(--navy);line-height:1.3}
+.wrow .wn span{display:block;font-weight:500;font-size:10.5px;color:var(--muted)}
+.wrow .wtrack{flex:1;background:#EEF2F9;border-radius:8px;height:32px;display:flex;align-items:center}
+.wrow .wfill{height:100%;border-radius:8px;background:linear-gradient(90deg,#2E5496,#4472C4);display:flex;align-items:center;justify-content:flex-end;padding-right:11px;color:#fff;font-size:12px;font-weight:700;white-space:nowrap;min-width:92px}
+.wrow .wfill.off{background:#C3CDDD;color:#4A5563}
+.wrow .wo{width:78px;text-align:right;flex-shrink:0;font-size:11.5px;color:var(--muted);font-weight:600}
+@media(max-width:700px){
+  .wrow .wn{width:96px;font-size:11.5px}
+  .wrow .wo{width:58px;font-size:10.5px}
+  .hc .hv{font-size:26px}
+  .cbtn{min-width:0;flex:1 1 45%;font-size:11.5px;padding:8px 9px}
+}
+.hint{display:flex;gap:18px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin-top:8px;padding-left:2px;line-height:1.5}
+.hint b{color:#5A6B86;font-weight:700}
+
+
+/* ---------- placeholder / โครงรอกรอก ---------- */
+.hc.ph{border-top-style:dashed}
+.phv{color:#C3CDDD !important;letter-spacing:2px}
+.phw{font-size:11px;font-weight:600;color:#A9B3C2;margin-top:2px}
+.phbox{display:flex;align-items:center;gap:13px;border:1.5px dashed #D3DCEA;border-radius:12px;background:#FAFBFD;padding:22px 20px;margin-top:4px;color:#A9B3C2}
+.phbox svg.ic{width:26px;height:26px;flex-shrink:0;stroke:#C3CDDD}
+.phbox b{display:block;font-size:13px;color:#8894A8;font-weight:700}
+.phbox span{display:block;font-size:11.5px;color:#A9B3C2;margin-top:3px;line-height:1.5}
+.phtrack{border:1.5px dashed #D3DCEA;background:#FAFBFD !important;justify-content:center}
+.phtrack span{font-size:11px;font-weight:600;color:#A9B3C2}
+</style>
+<style>
+/* ---------- vs / MOM compare ---------- */
+.vs{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:1px;background:var(--line);border-radius:11px;overflow:hidden;border:1px solid var(--line);margin-top:12px}
+.vsc{background:#fff;padding:12px 14px}
+.vsc .vl{font-size:11.5px;color:var(--muted);font-weight:500;line-height:1.3}
+.vsc .vr{display:flex;align-items:baseline;gap:8px;margin-top:5px;flex-wrap:wrap}
+.vsc .vnow{font-size:18.5px;font-weight:800;color:var(--navy);letter-spacing:-.3px}
+.vsc .vold{font-size:11.5px;color:#9AA5B5;font-weight:500}
+.vsc .vd{font-size:11px;font-weight:700;margin-top:3px}
+.vsc .vd.up{color:var(--green)}.vsc .vd.dn{color:var(--red)}.vsc .vd.nt{color:#8894A8}
+
+/* ---------- channel sub-tabs ---------- */
+.subsel{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:13px 18px;background:#F7F9FD;border-bottom:1px solid var(--line)}
+.subbtn{border:1px solid var(--line);background:#fff;font-family:inherit;border-radius:12px;padding:11px 15px;
+  cursor:pointer;text-align:left;transition:.15s;display:flex;align-items:center;gap:12px}
+.subbtn:hover{border-color:var(--sky)}
+.subbtn .sic{width:33px;height:33px;border-radius:9px;background:#EFF3FA;color:var(--blue);display:flex;
+  align-items:center;justify-content:center;flex-shrink:0;font-size:15px}
+.subbtn .s1{display:block;font-size:13.5px;font-weight:800;color:var(--navy);line-height:1.25}
+.subbtn .s2{display:block;font-size:11px;color:var(--muted);margin-top:1px;line-height:1.4}
+.subbtn.on{background:var(--navy);border-color:var(--navy)}
+.subbtn.on .s1{color:#fff}
+.subbtn.on .s2{color:#B9C6DC}
+.subbtn.on .sic{background:rgba(255,255,255,.17);color:#fff}
+.subpane>.sec:first-child{border-top:0}
+@media(max-width:700px){.subsel{grid-template-columns:1fr}}
+.hintfoot{border-top:1px solid var(--line);padding:12px 18px 15px}
+.hintfoot .hint{margin:0}
+
+/* ---------- campaign block heading ---------- */
+.blkno{width:31px;height:31px;border-radius:50%;background:var(--blue);color:#fff;font-size:15px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;letter-spacing:-.5px}
+.blkh{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 9px;padding:9px 13px;background:#F4F7FC;border-left:4px solid var(--blue);border-radius:0 10px 10px 0}
+.blkn{font-size:13.5px;font-weight:800;color:var(--navy);letter-spacing:-.2px}
+.blkt{font-size:10.5px;font-weight:700;color:#5A6B86;background:#fff;border:1px solid var(--line);padding:2px 9px;border-radius:20px}
+.blkb{margin-left:auto;font-size:11.5px;font-weight:700;color:#1F5F35;background:var(--greenbg);padding:3px 11px;border-radius:20px;white-space:nowrap}
+@media(max-width:700px){.blkb{margin-left:0}}
+
+/* ---------- status badge ---------- */
+.st{display:inline-block;font-size:10.5px;font-weight:700;padding:3px 10px;border-radius:20px;white-space:nowrap}
+.st-done{background:var(--greenbg);color:#24713F}
+.st-doing{background:#E6EEFA;color:#1F3864}
+.st-todo{background:#EEF2F9;color:#5A6B86}
+.st-stuck{background:var(--redbg);color:#A33}
+.st-due{background:var(--amberbg);color:#8A5E07}
+
+/* ---------- placeholder ---------- */
+.hc.ph{border-top-style:dashed}
+.phv{color:#C3CDDD !important;letter-spacing:2px}
+.phw{font-size:11px;font-weight:600;color:#A9B3C2;margin-top:2px}
+.phbox{display:flex;align-items:center;gap:13px;border:1.5px dashed #D3DCEA;border-radius:12px;background:#FAFBFD;padding:22px 20px;margin-top:4px;color:#A9B3C2}
+.phbox svg.ic{width:26px;height:26px;flex-shrink:0;stroke:#C3CDDD}
+.phbox b{display:block;font-size:13px;color:#8894A8;font-weight:700}
+.phbox span{display:block;font-size:11.5px;color:#A9B3C2;margin-top:3px;line-height:1.5}
+
+/* ---------- kpi note ---------- */
+.kpinote{font-size:11.5px;color:var(--muted);line-height:1.55;padding:9px 18px 0;background:#fff}
+
+/* ---------- expandable row ---------- */
+tbody tr.exrow td{background:#FAFBFE;padding:0;border-bottom:none}
+.exbtn{width:100%;border:0;background:transparent;font-family:inherit;font-size:12.5px;font-weight:700;color:var(--blue);padding:11px 11px;cursor:pointer;text-align:left;display:flex;align-items:center;gap:8px;transition:.15s}
+.exbtn:hover{background:#F2F6FC}
+.exbtn.on{color:var(--navy)}
+.exar{display:inline-block;font-size:11px;transition:.2s}
+.excount{font-size:10.5px;font-weight:600;color:#5A6B86;background:#EEF2F9;padding:2px 9px;border-radius:20px}
+tbody tr.expanel td{background:#FCFDFF;padding:13px 12px 15px;border-bottom:none}
+tbody tr.expanel .tw{border-color:#DCE4F0}
+
+/* ---------- action plan checkbox ---------- */
+.apck{width:18px;height:18px;accent-color:var(--green);cursor:pointer;vertical-align:middle}
+td.aptask{text-align:left !important;white-space:normal;font-weight:600;color:var(--navy);min-width:180px}
+td.apwhy,td.apres{text-align:left !important;white-space:normal;font-weight:500;color:#3E4A5C;font-size:12px;line-height:1.6;min-width:190px}
+td.apres{color:#6B5A2E;background:#FFFCF5}
+td.aptask.done{text-decoration:line-through;color:#9AA5B5}
+
+/* ---------- action plan fields ---------- */
+.apsel{font-family:inherit;font-size:11.5px;font-weight:700;border:1px solid var(--line);border-radius:20px;padding:4px 9px;cursor:pointer;outline:none;max-width:100%}
+.apsel.st-todo{background:#EEF2F9;color:#5A6B86}
+.apsel.st-doing{background:#E6EEFA;color:#1F3864;border-color:#C8D8F0}
+.apsel.st-done{background:var(--greenbg);color:#24713F;border-color:#CBE5D4}
+.apin{font-family:inherit;font-size:12px;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 9px;outline:none;width:118px;background:#FCFDFF;transition:.15s}
+.apin.apdate{width:142px;cursor:pointer;color:#4A5563}
+.apin.apdate:hover{border-color:var(--sky);background:#fff}
+.apin.apdate::-webkit-calendar-picker-indicator{cursor:pointer;opacity:.55}
+.apin.apdate:hover::-webkit-calendar-picker-indicator{opacity:1}
+.apin.wide{width:100%;min-width:200px}
+.apin:focus{border-color:var(--sky);background:#fff;box-shadow:0 0 0 3px rgba(143,170,220,.18)}
+.apin::placeholder{color:#B8C2D2}
+.pill.wait{background:var(--redbg);color:#A33}
+
+/* ---------- standalone collapsible ---------- */
+.exstand{border:1px solid var(--line);border-radius:10px;background:#FAFBFE;overflow:hidden}
+.exstand .exbtn{padding:12px 14px}
+.expanel2{margin-top:12px}
+
+/* ---------- campaign structure (card) ---------- */
+.cstr{border:1px solid #DDE5F2;border-radius:13px;overflow:hidden;background:#fff}
+.cshd{background:linear-gradient(90deg,#F2F6FC,#FAFCFF);border-left:4px solid #5B4BA8;padding:12px 15px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.csnm{font-size:14px;font-weight:800;color:var(--navy);letter-spacing:-.2px}
+.cstag{font-size:10px;font-weight:700;color:#5B4BA8;background:#EDE9FA;padding:3px 10px;border-radius:20px;white-space:nowrap}
+.csstats{display:flex;flex-wrap:wrap;row-gap:9px;padding:11px 15px;border-bottom:1px solid var(--line)}
+.csst{padding-right:17px;margin-right:17px;border-right:1px solid var(--line)}
+.csst:last-child{border-right:0;margin-right:0;padding-right:0}
+.csst .l{font-size:10.5px;color:var(--muted);font-weight:500;line-height:1.4}
+.csst .v{font-size:15px;font-weight:800;color:var(--navy);letter-spacing:-.3px;line-height:1.3}
+.csst.good .v{color:var(--green)}
+.csagw{padding:12px 15px 13px 30px;background:#FBFCFE;position:relative}
+.csagw:before{content:"";position:absolute;left:15px;top:0;bottom:0;width:2px;background:#DDE5F2}
+.csag{border:1px solid #E2E8F4;border-radius:11px;background:#fff;overflow:hidden;margin-bottom:10px}
+.csag:last-child{margin-bottom:0}
+.csaghd{padding:10px 14px;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.csagnm{font-size:13px;font-weight:700;color:var(--navy)}
+.csagtag{font-size:9.5px;font-weight:700;color:#5A6B86;background:#EEF2F9;padding:2px 9px;border-radius:20px;white-space:nowrap}
+.csagsame{margin-left:auto;font-size:10.5px;color:#9AA5B5;font-weight:500}
+.csstats.ag{border-top:1px solid var(--line);border-bottom:0;padding:9px 14px}
+.csstats.ag .csst .v{font-size:13.5px}
+.csag .exbtn{border-top:1px solid var(--line);background:#FAFBFE;padding:10px 14px;font-size:12px}
+.csag .exbtn:hover{background:#F2F6FC}
+.cskwp{padding:12px 14px 14px;background:#FCFDFF;border-top:1px solid var(--line)}
+@media(max-width:700px){
+ .csagw{padding-left:20px}.csagw:before{left:9px}
+ .csagsame{margin-left:0;width:100%}
+}
+
+/* ---------- week selector ---------- */
+.wsel{display:flex;gap:8px;margin-bottom:11px;flex-wrap:wrap}
+.wbtn{border:1px solid var(--line);background:#fff;font-family:inherit;border-radius:13px;padding:10px 15px;cursor:pointer;text-align:left;transition:.15s;flex:1;min-width:168px}
+.wbtn:hover{border-color:var(--sky)}
+.wbtn .wt{font-size:13.5px;font-weight:700;color:var(--navy)}
+.wbtn .wr{font-size:11.5px;color:var(--muted);margin-top:1px}
+.wbtn.on{background:var(--navy);border-color:var(--navy)}
+.wbtn.on .wt,.wbtn.on .wr{color:#fff}
+.wbtn.on .wr{opacity:.78}
+.wbtn.off{background:#F7F9FD;border-style:dashed;cursor:not-allowed;opacity:.75}
+.wbtn.off .wt{color:#9AA5B5}
+.wbtn.off:hover{border-color:var(--line)}
+
+/* ---------- IG plan: account bar ---------- */
+.igacct{border:1px solid var(--line);border-radius:14px;background:#fff;padding:16px 18px}
+.igacct h2{font-size:19px;font-weight:800;color:var(--navy);letter-spacing:-.3px;line-height:1.3}
+.ighandle{font-size:11.5px;color:var(--muted);margin-top:2px;line-height:1.5}
+.igsets{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+.igset{background:#F6F8FC;border:1px solid var(--line);border-radius:10px;padding:10px 13px}
+.igset .k{font-size:10.5px;font-weight:700;letter-spacing:.4px;color:var(--blue);text-transform:uppercase}
+.igset .v{font-size:14px;font-weight:700;color:var(--navy);margin-top:2px;line-height:1.35}
+.igset .n{font-size:11px;color:var(--muted);margin-top:3px;line-height:1.5}
+.igset.hi{background:var(--navy);border-color:var(--navy)}
+.igset.hi .k{color:#A8BDE0}.igset.hi .v{color:#fff;font-size:17px}
+.igset.hi .n{color:#BCC8DC}.igset.hi .n b{color:#fff}
+
+/* ---------- IG plan: post card ---------- */
+.ipost{display:grid;grid-template-columns:220px 1fr;border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;margin-bottom:13px}
+.ipost:last-of-type{margin-bottom:0}
+.ipimg{position:relative;background:#E9EEF7;min-height:175px}
+.ipimg img{width:100%;height:100%;object-fit:cover;display:block}
+.iprk{position:absolute;top:10px;left:10px;background:var(--navy);color:#fff;font-size:11px;font-weight:700;padding:3px 11px;border-radius:20px}
+.ipb{position:absolute;bottom:10px;left:10px;font-size:10.5px;font-weight:700;padding:3px 10px;border-radius:20px}
+.ipb.base{background:var(--greenbg);color:#24713F}
+.ipb.test{background:var(--amberbg);color:#8A5E07}
+.ipbody{padding:15px 17px 16px;min-width:0}
+.iptop{display:flex;justify-content:space-between;gap:13px;flex-wrap:wrap;align-items:flex-start}
+.iptitle{font-size:14.5px;font-weight:700;color:var(--navy);line-height:1.4}
+.ipmeta{font-size:11px;color:var(--muted);margin-top:2px}
+.iptag{display:inline-block;background:#EEF2F9;color:#5A6B86;font-size:10.5px;font-weight:600;padding:2px 9px;border-radius:20px;margin-top:6px}
+a.ipbtn{background:var(--blue);color:#fff;text-decoration:none;font-size:11.5px;font-weight:700;padding:7px 12px;border-radius:8px;white-space:nowrap;transition:.15s}
+a.ipbtn:hover{background:var(--navy)}
+.ipmets{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:12px 0}
+.ipmets>div{background:#fff;padding:8px 5px;text-align:center}
+.ipmets .m{font-size:10px;color:var(--muted);line-height:1.35}
+.ipmets .v{font-size:14px;font-weight:800;color:var(--navy);letter-spacing:-.3px;line-height:1.3}
+.ipmets>div.hi{background:#F2F6FC}
+.ipmets>div.hi .v{color:var(--blue)}
+.iprows{border-top:1px solid var(--line);padding-top:11px}
+.iprow{display:grid;grid-template-columns:100px 1fr;gap:11px;font-size:12.5px;margin-bottom:8px;line-height:1.68;align-items:start}
+.iprow:last-child{margin-bottom:0}
+.iprow .lab{font-size:11.5px;font-weight:700;color:var(--blue);padding-top:1px}
+.iprow .val{color:#3E4A5C}
+.iprow .val b{font-weight:700;color:var(--navy)}
+.igchip{display:inline-block;background:var(--blue);color:#fff;font-size:11px;font-weight:600;padding:2px 9px;border-radius:7px;margin:0 4px 3px 0}
+.igchip.g{background:#EEF2F9;color:#5A6B86}
+.igchip.o{background:var(--navy);color:#fff}
+/* ---------- IG plan: option switch ---------- */
+.optsel{display:flex;gap:8px;margin:0 0 12px;flex-wrap:wrap}
+.optbtn{flex:1;min-width:215px;border:1px solid var(--line);background:#fff;font-family:inherit;border-radius:12px;padding:11px 14px;cursor:pointer;text-align:left;transition:.15s}
+.optbtn:hover{border-color:var(--sky)}
+.optbtn .o1{font-size:13px;font-weight:800;color:var(--navy);display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.optbtn .o2{font-size:11.5px;color:var(--muted);margin-top:2px;line-height:1.45}
+.optbtn.on{background:var(--navy);border-color:var(--navy)}
+.optbtn.on .o1,.optbtn.on .o2{color:#fff}
+.optbtn.on .o2{opacity:.82}
+.optrec{font-size:9.5px;font-weight:700;background:var(--greenbg);color:#24713F;padding:2px 8px;border-radius:20px;white-space:nowrap}
+.optbtn.on .optrec{background:rgba(255,255,255,.22);color:#fff}
+.optd{font-size:12.5px;line-height:1.68;color:#3E4A5C;background:#F7F9FD;border-left:3px solid var(--sky);border-radius:0 9px 9px 0;padding:11px 14px;margin-bottom:12px}
+.optd b{color:var(--navy)}
+
+/* ---------- IG plan: image placeholder + metric note ---------- */
+.ipimg.ph{display:flex;align-items:center;justify-content:center;background:#F2F5FA;border-right:1px dashed #D3DCEA}
+.ipph{text-align:center;color:#9AA5B5;font-size:11px;font-weight:600;line-height:1.65;padding:18px 14px}
+.ipph b{display:block;font-size:12.5px;color:#8894A8;margin-bottom:3px}
+.ipmnote{font-size:10.5px;color:var(--muted);margin:-6px 0 11px;line-height:1.5}
+.iprow .val .warn{color:#8A5E07}
+
+@media(max-width:760px){
+ .igsets{grid-template-columns:repeat(2,1fr)}
+ .ipost{grid-template-columns:1fr}
+ .ipimg{max-height:250px}
+ .ipimg.ph{min-height:120px;border-right:0;border-bottom:1px dashed #D3DCEA}
+ .ipmets{grid-template-columns:repeat(3,1fr)}
+ .iprow{grid-template-columns:1fr;gap:1px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top">
+  <div class="brand"><span class="bi">◧</span><span>Ads Dashboard · December 2026<small>WPC · LUCK · ATELIER</small></span></div>
+</div>
+<div class="csel" id="chsel"></div>
+<div id="panes"></div>
+<div class="foot" id="globalfoot"></div>
+</div>
+<script>
+/* ============================================================
+   DATA BLOCK — แก้ตัวเลขที่นี่ที่เดียว
+   เดือนธันวาคม 2569 · 3 ช่องทาง
+   ============================================================ */
+const ICONS = {
+  bag:'<path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/>',
+  globe:'<circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20a15 15 0 0 1 0-20"/>',
+  cal:'<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
+  check:'<path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>',
+  sum:'<path d="M3 3h18v4H3z"/><path d="M3 10h18v4H3z"/><path d="M3 17h18v4H3z"/>',
+  layers:'<path d="M12 2 2 7l10 5 10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/>',
+  tag:'<path d="M20.6 13.4 12 22l-9-9V3h10z"/><circle cx="7.5" cy="7.5" r="1.2" fill="currentColor" stroke="none"/>',
+  ban:'<circle cx="12" cy="12" r="10"/><path d="M4.9 4.9l14.2 14.2"/>',
+  coin:'<circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5h4a1.8 1.8 0 0 1 0 3.6h-3a1.8 1.8 0 0 0 0 3.6h4"/>',
+  chart:'<path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/>',
+  ig:'<rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/>'
+};
+
+
+const IMGS = {};
+
+/* ---------- แถวเลือกสัปดาห์ ---------- */
+const WEEKLIST = [
+ {n:'Week 1', i:0},
+ {n:'Week 2'},
+ {n:'Week 3'},
+ {n:'Week 4'}
+];
+
+/* ---------- สัปดาห์ ---------- */
+const WEEKS = [
+{
+ key:'w1', n:'Week 1', range:'27 พ.ย. – 3 ธ.ค.', full:'สัปดาห์แรกของเดือนธันวาคม 2569',
+ head:'สัปดาห์เปลี่ยนรอบทั้ง 3 ช่องทาง — Shopee LUCK ปิดรอบเก่า 30 พ.ย. เปิดรอบใหม่ 1 ธ.ค. ROAS รวมลดจาก 5.20 เหลือ 2.60 (ข้อมูล 27 พ.ย.–3 ธ.ค. · คาบ 2 รอบ) · Website WPC แก้ headline เพิ่มเป็น 9 คำเมื่อ 2 ธ.ค. คนกดปุ่ม LINE เพิ่มจาก 25 เป็น 38 ครั้ง ต้นทุนถูกลงเหลือ ฿44.41 · IG ATELIER รอบจบ 30 พ.ย. สัปดาห์นี้จึงมีข้อมูลแค่ 4 วัน รอบใหม่ 4 ธ.ค. ยังไม่ได้เริ่มยิง',
+ biz:[
+
+  /* ============================================================
+     Website WPC · Google Ads · Search
+     ============================================================ */
+  {name:'Website WPC', color:'var(--wpc)', sub:'Google Ads · Search', ch:[
+   {name:'Website WPC', key:'wpc', dsub:'KPI · เส้นทางลูกค้า · โครงสร้างแคมเปญ · คีย์เวิร์ด', sub:'Google Ads · Search · 27 พ.ย.–3 ธ.ค. · 7 วัน · 1 แคมเปญ · 1 Ad Group', icon:'globe', color:'#5B4BA8', tag:['แก้ headline 2 ธ.ค. · LINE เพิ่มเป็น 38','ok'],
+    kpi:[
+     {l:'คนกดโฆษณา',n:894,dec:0,suf:' คน',cmp:{ar:'up',tone:1,txt:'เพิ่มขึ้น 57 คน',from:'837 คน'}},
+     {l:'จ่ายต่อ 1 คลิก',n:1.89,dec:2,pre:'฿',cmp:{ar:'dn',tone:1,txt:'ถูกลง ฿0.09',from:'฿1.98'}},
+     {l:'อัตราคนกดโฆษณา<br><span style="font-weight:400;color:#9AA5B5">CTR</span>',n:7.25,dec:2,suf:'%',cmp:{ar:'up',tone:1,txt:'เพิ่มขึ้น 0.10 จุด',from:'7.15%'}},
+     {l:'คนกดปุ่ม LINE<br><span style="font-weight:400;color:#9AA5B5">= Conversion ของแคมเปญ</span>',n:38.00,dec:2,suf:' ครั้ง',cmp:{ar:'up',tone:1,txt:'เพิ่มขึ้น 13.00 ครั้ง',from:'25.00 ครั้ง'}},
+     {l:'ต้นทุนต่อ LINE 1 ครั้ง',n:44.41,dec:2,pre:'฿',cmp:{ar:'dn',tone:1,txt:'ถูกลง ฿21.95',from:'฿66.36'}},
+     {l:'คนกดปุ่มโทรในโฆษณา<br><span style="font-weight:400;color:#9AA5B5">ไม่ได้นับเป็น Conversion</span>',n:77,dec:0,suf:' ครั้ง',cmp:{ar:'up',tone:1,txt:'เพิ่มขึ้น 10 ครั้ง',from:'67 ครั้ง'}},
+     {l:'คนซื้อสำเร็จบนเว็บ',n:0,dec:0,suf:' ครั้ง',cmp:{ar:'nt',tone:0,txt:'ยังไม่เคยมีเลยตั้งแต่ ส.ค. 69',from:'0 ครั้ง'}}],
+    kpiNote:'<b>ช่วงข้อมูลของช่องทางนี้คือ 27 พ.ย.–3 ธ.ค. 2569 รวม 7 วัน</b> วันที่ 27–30 เป็นของเดือนพฤศจิกายน · เทียบกับสัปดาห์ที่ 4 ของเดือนพฤศจิกายน (20–26 พ.ย. · 7 วันเท่ากัน) · <b>2 ธ.ค. แก้ headline เพิ่มจาก 7 เป็น 9 คำ</b> จึงมีข้อมูลหลังแก้แค่ 2 วัน ยังสรุปผลไม่ได้ · Optimization score 65.8% ลดจาก 65.9% · Ad strength ยังเป็น Poor เหมือนเดิม',
+    tables:[
+     {blk:{n:'เส้นทางลูกค้า สัปดาห์ที่ 1',t:'27 พ.ย.–3 ธ.ค. 69',b:'อ่านจากบนลงล่าง'},
+      sub:'เริ่มจากคนเห็นโฆษณา ไล่ลงมาจนถึงคนซื้อ · ตัวเลขทุกบรรทัดเป็น <b>จำนวนครั้ง</b> ไม่ใช่จำนวนเงิน',
+      cols:['ขั้นตอน','จำนวนครั้ง','เหลือกี่ % จากขั้นก่อนหน้า','หมายเหตุ'],
+      dirs:[0,'up','up',0],
+      rows:[
+       ['1 · เห็นโฆษณา',{n:12329,dec:0,suf:' ครั้ง'},'—','ขั้นเริ่มต้น · เพิ่มจาก 11,703 ครั้ง'],
+       ['2 · กดโฆษณา',{n:894,dec:0,suf:' ครั้ง'},{n:7.25,dec:2,suf:'%'},'นับคลิกทั้งหมดของแคมเปญ'],
+       ['3 · กดปุ่ม LINE',{n:38.00,dec:2,suf:' ครั้ง'},{n:4.25,dec:2,suf:'%'},'นี่คือ Conversion ของแคมเปญ'],
+       ['4 · ใส่ตะกร้าสินค้า',{n:4.00,dec:2,suf:' ครั้ง'},{n:10.53,dec:2,suf:'%'},'เพิ่มจาก 1.00 ครั้ง · เป็น Secondary ไม่รวมใน 38.00'],
+       ['5 · ซื้อสำเร็จ',{n:0,dec:2,suf:' ครั้ง'},{n:0,dec:2,suf:'%'},'แท็กขึ้น Misconfigured · ตัวเลขยังเชื่อไม่ได้']],
+      note:'<b>LINE เพิ่มจาก 25.00 เป็น 38.00 ครั้ง</b> และต้นทุนต่อครั้งถูกลงเหลือ ฿44.41 จาก ฿66.36 · แยกตามชนิดคลิกแล้วมาจาก Headline 34.50 ครั้ง · Get location details 3.00 ครั้ง · Driving direction 0.50 ครั้ง · <b>ใส่ตะกร้าเพิ่มจาก 1.00 เป็น 4.00 ครั้ง</b> เป็น Secondary จึงไม่รวมอยู่ใน 38.00 · <b>คนกดปุ่มโทร 77 ครั้งก็ไม่ได้นับรวมเช่นกัน</b> · <b>ซื้อสำเร็จยังเป็น 0.00 แต่แท็กขึ้นสถานะ Misconfigured</b> ตัวเลขนี้จึงยังเชื่อไม่ได้ ต้องแก้แท็กก่อน · headline ใหม่เพิ่งแก้ 2 ธ.ค. จึงยังบอกไม่ได้ว่าที่เพิ่มขึ้นมาจากการแก้'},
+
+     {struct:true,label:'โครงสร้างแคมเปญ',sub:'มีแคมเปญเดียวและ Ad Group เดียวที่ใช้งบ · กลุ่ม 01 - แบตเตอรี่ ยังปิดอยู่ · <b>Optimization score ลดจาก 65.9% เหลือ 65.8%</b> · อีก 2 แคมเปญ (GO-RA-WOR040 · brand และ ร้านอะไหล่) เปิดสถานะไว้และยังใช้งบ ฿0 เหมือนเดิม',
+      cmp:{no:1,n:'WPC | Search | ทั่วไป - Search Campaign',s:[{l:'ค่าโฆษณา',v:{n:1687.51,dec:2,pre:'฿'}},{l:'คลิก',v:{n:894,dec:0}},{l:'การแสดงผล',v:{n:12329,dec:0}},{l:'CTR',v:{n:7.25,dec:2,suf:'%'},g:1},{l:'ต้นทุน/คลิก',v:{n:1.89,dec:2,pre:'฿'}},{l:'Conversion (คนกด LINE)',v:{n:38.00,dec:2,suf:' ครั้ง'},g:1},{l:'งบรายวัน',v:'฿250 / วัน'},{l:'กลยุทธ์ราคาเสนอ',v:'Maximize clicks'}]},
+      ags:[
+       {n:'02 - ทั่วไป',s:[{l:'ค่าโฆษณา',v:{n:1687.51,dec:2,pre:'฿'}},{l:'คลิก',v:{n:894,dec:0}},{l:'การแสดงผล',v:{n:12329,dec:0}},{l:'CTR',v:{n:7.25,dec:2,suf:'%'},g:1},{l:'ต้นทุน/คลิก',v:{n:1.89,dec:2,pre:'฿'}},{l:'Conversion (คนกด LINE)',v:{n:38.00,dec:2,suf:' ครั้ง'},g:1}],
+        kw:{id:'kw02w1dec', count:'32 คำ', table:{sub:'<b>ไฟล์ Search keyword report ของสัปดาห์นี้มี 32 คำ เป็น Phrase match ทั้งหมด เท่ากับสัปดาห์ที่ 4 ของเดือนพฤศจิกายนทุกคำ</b> สัปดาห์นี้ไม่ได้เพิ่มหรือตัดคำไหนออก · 26 คำอยู่ในกลุ่ม 02 - ทั่วไป ที่ใช้งบ และอีก 6 คำอยู่ในกลุ่ม 01 - แบตเตอรี่ ที่ปิดอยู่ · มี 19 คำที่มีคลิก รวม ฿1,687.51 · 894 คลิก · 12,329 การแสดงผล ตรงกับยอดแคมเปญพอดี · ไฟล์สัปดาห์นี้มีคอลัมน์การแสดงผล คะแนนคุณภาพ และ Conversion มาด้วย',
+      cols:['คีย์เวิร์ด','Match type','ค่าโฆษณา','คลิก','การแสดงผล','CTR','คะแนนคุณภาพ','Conversion'],
+      dirs:[0,0,'nt','up','nt','up','up','up'],
+      rows:[
+       ['จำหน่ายอะไหล่รถยนต์','Phrase',{n:601.12,dec:2},{n:313,dec:0},{n:3133,dec:0},{n:9.99,dec:2,suf:'%'},{n:7,dec:0},{n:16.00,dec:2}],
+       ['อะไหล่วรจักร','Phrase',{n:155.58,dec:2},{n:89,dec:0},{n:640,dec:0},{n:13.91,dec:2,suf:'%'},{n:7,dec:0},{n:2.00,dec:2}],
+       ['ร้านอะไหล่วรจักร','Phrase',{n:139.93,dec:2},{n:80,dec:0},{n:532,dec:0},{n:15.04,dec:2,suf:'%'},{n:7,dec:0},{n:2.00,dec:2}],
+       ['อะไหล่ TOYOTA','Phrase',{n:117.27,dec:2},{n:60,dec:0},{n:530,dec:0},{n:11.32,dec:2,suf:'%'},{n:7,dec:0},{n:5.00,dec:2}],
+       ['ร้านอะไหล่รถยนต์','Phrase',{n:108.09,dec:2},{n:57,dec:0},{n:1196,dec:0},{n:4.77,dec:2,suf:'%'},{n:4,dec:0},{n:3.00,dec:2}],
+       ['ขายอะไหล่รถยนต์','Phrase',{n:103.23,dec:2},{n:55,dec:0},{n:715,dec:0},{n:7.69,dec:2,suf:'%'},{n:6,dec:0},{n:1.00,dec:2}],
+       ['อะไหล่แท้','Phrase',{n:86.36,dec:2},{n:43,dec:0},{n:345,dec:0},{n:12.46,dec:2,suf:'%'},{n:3,dec:0},{n:2.00,dec:2}],
+       ['อะไหล่รถยนต์','Phrase',{n:80.53,dec:2},{n:39,dec:0},{n:600,dec:0},{n:6.50,dec:2,suf:'%'},{n:7,dec:0},{n:0,dec:2}],
+       ['ร้านอะไหล่ใกล้ฉัน','Phrase',{n:75.91,dec:2},{n:38,dec:0},{n:1459,dec:0},{n:2.60,dec:2,suf:'%'},{n:3,dec:0},{n:0,dec:2}],
+       ['อะไหล่รถ','Phrase',{n:56.30,dec:2},{n:32,dec:0},{n:722,dec:0},{n:4.43,dec:2,suf:'%'},{n:5,dec:0},{n:3.00,dec:2}],
+       ['อะไหล่ยนต์','Phrase',{n:53.79,dec:2},{n:28,dec:0},{n:983,dec:0},{n:2.85,dec:2,suf:'%'},{n:5,dec:0},{n:1.00,dec:2}],
+       ['อะไหล่รถยนต์ใกล้ฉัน','Phrase',{n:39.26,dec:2},{n:20,dec:0},{n:817,dec:0},{n:2.45,dec:2,suf:'%'},{n:5,dec:0},{n:1.00,dec:2}],
+       ['แหล่งขายอะไหล่รถยนต์','Phrase',{n:22.59,dec:2},{n:12,dec:0},{n:213,dec:0},{n:5.63,dec:2,suf:'%'},{n:5,dec:0},{n:1.00,dec:2}],
+       ['หาอะไหล่รถยนต์','Phrase',{n:15.97,dec:2},{n:9,dec:0},{n:124,dec:0},{n:7.26,dec:2,suf:'%'},{n:4,dec:0},{n:0,dec:2}],
+       ['อะไหล่รถตู้','Phrase',{n:8.63,dec:2},{n:4,dec:0},{n:66,dec:0},{n:6.06,dec:2,suf:'%'},{n:5,dec:0},{n:0,dec:2}],
+       ['อะไหล่รถยนต์ออนไลน์','Phrase',{n:8.02,dec:2},{n:5,dec:0},{n:62,dec:0},{n:8.06,dec:2,suf:'%'},{n:8,dec:0},{n:1.00,dec:2}],
+       ['ซื้ออะไหล่รถยนต์','Phrase',{n:6.99,dec:2},{n:5,dec:0},{n:77,dec:0},{n:6.49,dec:2,suf:'%'},{n:7,dec:0},{n:0,dec:2}],
+       ['อะไหล่ MG','Phrase',{n:3.99,dec:2},{n:2,dec:0},{n:31,dec:0},{n:6.45,dec:2,suf:'%'},{n:5,dec:0},{n:0,dec:2}],
+       ['อะไหล่รถยนต์วรจักร','Phrase',{n:3.95,dec:2},{n:3,dec:0},{n:82,dec:0},{n:3.66,dec:2,suf:'%'},{n:7,dec:0},{n:0,dec:2}],
+       ['<span class="pill old">ไม่มีคลิก 7 คำ</span> อยู่ในกลุ่ม 02 - ทั่วไป<span class="sub">อะไหล่รถยนต์ ส่งด่วน · อะไหล่รถยนต์ส่งด่วน · อะไหล่คอมมิวเตอร์ · อะไหล่ OEM · อะไหล่มินิบัส · อะไหล่ COMMUTER · อะไหล่ COASTER</span>','Phrase',{n:0,dec:2},{n:0,dec:0},{n:2,dec:0},'—','—',{n:0,dec:2}],
+       ['<span class="pill wait">ปิดอยู่ 6 คำ</span> อยู่ในกลุ่ม 01 - แบตเตอรี่<span class="sub">แบตเตอรี่รถยนต์ · แบตเตอรี่ ultra · แบตเตอรี่ solite · ร้านแบตเตอรี่ วรจักร · ร้านแบตเตอรี่ใกล้ฉัน · แบตเตอรี่รถยนต์ วรจักร</span>','Phrase',{n:0,dec:2},{n:0,dec:0},{n:0,dec:0},'—','—',{n:0,dec:2}]],
+      tot:['รวม 32 คีย์เวิร์ด','—',{n:1687.51,dec:2},{n:894,dec:0},{n:12329,dec:0},{n:7.25,dec:2,suf:'%'},'—',{n:38.00,dec:2}],
+      note:'<b>จำหน่ายอะไหล่รถยนต์ เป็นคำหลักของสัปดาห์</b> กินงบ ฿601.12 คิดเป็น 35.6% ของทั้งหมด และทำ Conversion ได้ 16.00 ครั้งจาก 38.00 ครั้ง · <b>อะไหล่ TOYOTA คุ้มรองลงมา</b> ได้ 5.00 ครั้งจากงบแค่ ฿117.27 · <b>อะไหล่แท้ และ ร้านอะไหล่ใกล้ฉัน คะแนนคุณภาพต่ำสุดที่ 3</b> ใช้งบรวม ฿162.27 ได้ Conversion รวม 2.00 ครั้ง · ร้านอะไหล่ใกล้ฉัน ได้การแสดงผล 1,459 ครั้งแต่ CTR แค่ 2.60% ต่ำสุดในคำที่ใช้งบเกิน ฿50'}}}]},
+
+     {label:'ใครเห็นโฆษณาบ้าง',cols:['อุปกรณ์','ค่าโฆษณา','คลิก','การแสดงผล','สัดส่วนงบ'],dirs:[0,'nt','nt','nt','nt'],
+      rows:[['มือถือ',{n:1507.04,dec:2},{n:797,dec:0},{n:11523,dec:0},{n:89.3,dec:1,suf:'%'}],
+            ['คอมพิวเตอร์',{n:159.24,dec:2},{n:86,dec:0},{n:665,dec:0},{n:9.4,dec:1,suf:'%'}],
+            ['แท็บเล็ต',{n:21.23,dec:2},{n:11,dec:0},{n:141,dec:0},{n:1.3,dec:1,suf:'%'}]],
+      tot:['รวม',{n:1687.51,dec:2},{n:894,dec:0},{n:12329,dec:0},{n:100.0,dec:1,suf:'%'}],
+      note:'คนเห็นโฆษณาเป็นผู้ชาย 80.56% ของคนที่ Google รู้เพศ · ช่วงอายุที่เห็นมากสุดคือชาย 25–34 ปี (23.25%) ชาย 35–44 ปี (20.15%) และชาย 45–54 ปี (17.88%)'}],
+
+
+    changes:[['2 ธ.ค.','<b>แก้ headline ของโฆษณา เพิ่มจาก 7 เป็น 9 คำ</b> เพิ่มใหม่ “ผู้จำหน่ายชิ้นส่วนอะไหล่รถยนต์” และ “ยกอะไหล่ทั้งวรจักรมาให้คุณ” · แก้ “วรจักรพาร์ทเซ็นเตอร์ WPC AUTO” เป็น “วรจักรพาร์ทเซ็นเตอร์” และ “อะไหล่รถยนต์ครบวงจร” เป็น “อะไหล่รถยนต์คุณภาพ ครบวงจร” · แก้คำอธิบายบรรทัดแรกด้วย','มีข้อมูลหลังแก้แค่ 2 วัน (2–3 ธ.ค.) ยังสรุปผลไม่ได้ · Ad strength ยังเป็น Poor เหมือนเดิม · คีย์เวิร์ดไม่ได้แตะเลย']],
+
+    cal:{title:'ปฏิทินการแก้ไข · Website WPC', note:'ปักหมุดเฉพาะเหตุการณ์ที่เกิดในเดือนธันวาคม · ช่วงข้อมูล 27 พ.ย.–3 ธ.ค. 2569 · วันที่ 27–30 เป็นของเดือนพฤศจิกายน จึงไม่มีหมุดแสดงในปฏิทินนี้',
+      mo:11, lastData:3,
+      events:{
+        2:[{t:'แก้ headline เพิ่มเป็น 9 คำ',k:'g'}]
+      },
+      legend:[['#EDE9FA','Google Ads'],['#FDECEC','ปิด / ยกเลิกการตั้งค่า'],['#FFF1DB','รอบประเมิน']]},
+
+    plan:{title:'Action Plan · Website WPC', key:'wpc-w1dec',
+      note:'ติ๊กช่องซ้ายแล้วสถานะจะเปลี่ยนเป็น “เสร็จสิ้น” อัตโนมัติ · กรอกวันที่และหมายเหตุได้เอง',
+      rows:[
+       ['<b>ดูผล headline ใหม่ให้ครบ 7 วัน</b><span class="sub">แก้ 2 ธ.ค. · ตอนนี้มีข้อมูลหลังแก้แค่ 2 วัน</span>',
+        'LINE เพิ่มจาก 25.00 เป็น 38.00 ครั้ง แต่ยังแยกไม่ได้ว่ามาจาก headline ใหม่หรือมาจากอย่างอื่น',
+        'รู้ว่า headline ใหม่ทำให้ LINE เพิ่มขึ้นจริงไหม',
+        {st:'todo'}]
+      ]}}
+  ]},
+
+  /* ============================================================
+     LUCK Thailand · Shopee Ads
+     ============================================================ */
+  {name:'LUCK Thailand', color:'var(--luck)', sub:'Shopee Ads', ch:[
+   {name:'Shopee LUCK', key:'shopee', dsub:'KPI · รอบเก่า · รอบใหม่', sub:'คาบ 2 รอบ · 27 พ.ย.–3 ธ.ค. · 7 วัน · ปิดรอบเก่า 30 พ.ย. เปิดรอบใหม่ 1 ธ.ค.', icon:'bag', color:'#2E5496', tag:['เปลี่ยนรอบ · ROAS ลดจากสัปดาห์ที่ 4','bd'],
+    kpi:[
+     {l:'ROAS',n:2.60,dec:2,cmp:{ar:'dn',tone:-1,txt:'ลดลง 2.60',from:'5.20'}},
+     {l:'Direct ROAS',n:1.83,dec:2,cmp:{ar:'dn',tone:-1,txt:'ลดลง 1.86',from:'3.69'}},
+     {l:'ยอดขายจากแอด',n:10031,dec:0,pre:'฿',cmp:{ar:'dn',tone:-1,txt:'เฉลี่ยวันละ ฿1,433',from:'วันละ ฿2,325'}},
+     {l:'ออเดอร์จากแอด',n:10,dec:0,cmp:{ar:'dn',tone:-1,txt:'เฉลี่ยวันละ 1.4 ออเดอร์',from:'วันละ 2.1 ออเดอร์'}},
+     {l:'ค่าโฆษณา',n:3857.65,dec:2,pre:'฿',cmp:{ar:'up',tone:-1,txt:'เฉลี่ยวันละ ฿551.09',from:'วันละ ฿447.08'}},
+     {l:'คลิก',n:843,dec:0,cmp:{ar:'up',tone:1,txt:'เฉลี่ยวันละ 120 คลิก',from:'วันละ 119 คลิก'}}],
+    kpiNote:'เทียบกับสัปดาห์ที่ 4 ของเดือนพฤศจิกายน (20–26 พ.ย. · 7 วันเท่ากัน) · <b>สัปดาห์นี้คาบ 2 รอบ</b> รอบเก่า (เปิด 5 พ.ย.) สิ้นสุด 30 พ.ย. จึงนับรอบเก่าได้ 4 วัน (27–30 พ.ย.) และรอบใหม่ (1–31 ธ.ค.) นับได้ 3 วัน (1–3 ธ.ค.) · ตัวเลข KPI ข้างบนเป็นยอดรวมทั้งสองรอบ ส่วนตารางด้านล่างแยกให้ดูทีละรอบ · ค่าโฆษณา ฿3,857.65 ตรงกับยอดตัดเครดิตจริง · <b>เติมเครดิต ฿20,000 เมื่อ 27 พ.ย.</b> · การแสดงผล 28,324 ครั้ง · CTR 2.98%',
+    tables:[
+     {blk:{no:1,n:'รอบเก่า · เปิด 5 พ.ย. สิ้นสุด 30 พ.ย.',t:'นับ 27–30 พ.ย.',b:'4 วัน'},
+      sub:'เรียงตามค่าโฆษณาจากมากไปน้อย · <b>4 วันสุดท้ายของรอบที่ยิงมาตลอดเดือนพฤศจิกายน</b>',
+      cols:['แคมเปญ','ประเภท','ค่าโฆษณา','ยอดขาย','เป้า ROAS','ROAS','Direct ROAS','ออเดอร์','คลิก','การแสดงผล','CTR'],
+      dirs:[0,0,'nt','up',0,'up','up','up','up','nt','up'],
+      rows:[
+       ['กลุ่มผ้าขนหนู','กลุ่มสินค้า',{n:1082.23,dec:2},{n:2911,dec:0},{n:7.0,dec:1},{n:2.69,dec:2},{n:1.10,dec:2},{n:3,dec:0},{n:332,dec:0},{n:10434,dec:0},{n:3.18,dec:2,suf:'%'}],
+       ['Swift Wrap','รายสินค้า',{n:410.59,dec:2},{n:3745,dec:0},{n:5.0,dec:1},{n:9.12,dec:2},{n:6.32,dec:2},{n:4,dec:0},{n:73,dec:0},{n:2562,dec:0},{n:2.85,dec:2,suf:'%'}],
+       ['Gataway Family Set','รายสินค้า',{n:394.79,dec:2},{n:0,dec:0},{n:4.8,dec:1},{n:0,dec:2},{n:0,dec:2},{n:0,dec:0},{n:46,dec:0},{n:1871,dec:0},{n:2.46,dec:2,suf:'%'}],
+       ['Baby C ฟ้า','รายสินค้า',{n:284.28,dec:2},{n:2410,dec:0},{n:5.0,dec:1},{n:8.48,dec:2},{n:8.13,dec:2},{n:2,dec:0},{n:45,dec:0},{n:1789,dec:0},{n:2.52,dec:2,suf:'%'}],
+       ['Baby B ชมพู','รายสินค้า',{n:163.80,dec:2},{n:0,dec:0},{n:5.0,dec:1},{n:0,dec:2},{n:0,dec:2},{n:0,dec:0},{n:15,dec:0},{n:1150,dec:0},{n:1.30,dec:2,suf:'%'}]],
+      tot:['รวมรอบเก่า','—',{n:2335.69,dec:2},{n:9066,dec:0},'—',{n:3.88,dec:2},{n:2.61,dec:2},{n:9,dec:0},{n:511,dec:0},{n:17806,dec:0},{n:2.87,dec:2,suf:'%'}],
+      note:'<b>Swift Wrap คุ้มสุด ROAS 9.12 ได้ 4 ออเดอร์จากงบแค่ ฿410.59</b> และ Direct ROAS 6.32 · <b>Baby C กลับมาได้ 2 ออเดอร์ ROAS 8.48</b> หลังจากไม่ได้ออเดอร์มาสองสัปดาห์ติด · <b>Gataway Family Set และ Baby B ใช้งบรวม ฿558.59 แต่ไม่ได้ออเดอร์เลย</b> · กลุ่มผ้าขนหนูกินงบมากสุด ฿1,082.23 แต่ ROAS แค่ 2.69 ต่ำกว่าเป้า 7.0 อยู่มาก'},
+
+     {blk:{no:2,n:'รายการสินค้าในกลุ่มผ้าขนหนู รอบเก่า',t:'27–30 พ.ย.',b:'4 วัน · เป้า ROAS 7.0'},
+      sub:'เรียงตามค่าโฆษณาจากมากไปน้อย',
+      cols:['สินค้า','ค่าโฆษณา','ยอดขาย','ROAS','Direct ROAS','ออเดอร์','คลิก','การแสดงผล','CTR'],
+      dirs:[0,'nt','up','up','up','up','up','nt','up'],
+      rows:[
+       ['Feline',{n:832.64,dec:2},{n:2560,dec:0},{n:3.07,dec:2},{n:1.43,dec:2},{n:2,dec:0},{n:180,dec:0},{n:6742,dec:0},{n:2.67,dec:2,suf:'%'}],
+       ['Gataway',{n:155.09,dec:2},{n:0,dec:0},{n:0,dec:2},{n:0,dec:2},{n:0,dec:0},{n:111,dec:0},{n:2410,dec:0},{n:4.61,dec:2,suf:'%'}],
+       ['Terrazzo',{n:50.87,dec:2},{n:351,dec:0},{n:6.90,dec:2},{n:0,dec:2},{n:1,dec:0},{n:26,dec:0},{n:847,dec:0},{n:3.07,dec:2,suf:'%'}],
+       ['Four Elements',{n:28.33,dec:2},{n:0,dec:0},{n:0,dec:2},{n:0,dec:2},{n:0,dec:0},{n:11,dec:0},{n:307,dec:0},{n:3.58,dec:2,suf:'%'}],
+       ['Matha’s Favorite',{n:15.30,dec:2},{n:0,dec:0},{n:0,dec:2},{n:0,dec:2},{n:0,dec:0},{n:4,dec:0},{n:128,dec:0},{n:3.12,dec:2,suf:'%'}]],
+      tot:['รวมแคมเปญ',{n:1082.23,dec:2},{n:2911,dec:0},{n:2.69,dec:2},{n:1.10,dec:2},{n:3,dec:0},{n:332,dec:0},{n:10434,dec:0},{n:3.18,dec:2,suf:'%'}],
+      note:'<b>Feline กินงบ 76.9% ของกลุ่ม</b> ฿832.64 ได้ 2 ออเดอร์ ROAS 3.07 ยังต่ำกว่าเป้า 7.0 · <b>Terrazzo ใช้งบแค่ ฿50.87 แต่ได้ 1 ออเดอร์ ROAS 6.90</b> สูงสุดของกลุ่ม · Gataway ได้ CTR 4.61% สูงสุดของกลุ่มแต่ไม่มีออเดอร์เลย'},
+
+     {blk:{no:3,n:'รอบใหม่ · เปิด 1 ธ.ค. จบ 31 ธ.ค.',t:'นับ 1–3 ธ.ค.',b:'3 วัน · ช่วงเรียนรู้'},
+      sub:'<b>รอบใหม่มี 5 แคมเปญ งบรวม ฿940 ต่อวัน</b> · โฆษณารายสินค้าทั้ง 4 ตัวเปลี่ยนเป็น <b>ตั้งราคาประมูลอัตโนมัติ</b> จึงไม่มีเป้า ROAS ที่ตั้งเอง มีแต่ช่วง ROAS ที่ Shopee คาดการณ์ให้ · มีแค่กลุ่มผ้าขนหนูที่ยังตั้งเป้า ROAS เองที่ 7.0 และเปิด ROAS Protection กับโหมด rapid boost · ข้อมูลมีแค่ 3 วัน ยังอยู่ในช่วงเรียนรู้ ตัวเลขจะยังแกว่ง',
+      cols:['แคมเปญ','การตั้งราคาประมูล','งบ/วัน','เป้า ROAS<span class="sub">หรือช่วงคาดการณ์</span>','ค่าโฆษณา','ยอดขาย','ROAS','Direct ROAS','ออเดอร์','คลิก','การแสดงผล','CTR'],
+      dirs:[0,0,0,0,'nt','up','up','up','up','up','nt','up'],
+      rows:[
+       ['กลุ่มผ้าขนหนู','ตั้งเป้า ROAS เอง<span class="sub">ROAS Protection · rapid boost</span>','฿500','<b>เป้า 7.0</b>',{n:732.83,dec:2},{n:0,dec:0},{n:0,dec:2},{n:0,dec:2},{n:0,dec:0},{n:237,dec:0},{n:6046,dec:0},{n:3.92,dec:2,suf:'%'}],
+       ['Swift Wrap <span class="pill new">เปลี่ยนเป็นอัตโนมัติ</span>','ประมูลอัตโนมัติ','฿120','4.69 ~ 7.55<span class="sub">ช่วงคาดการณ์</span>',{n:360.00,dec:2},{n:965,dec:0},{n:2.68,dec:2},{n:2.68,dec:2},{n:1,dec:0},{n:28,dec:0},{n:1759,dec:0},{n:1.59,dec:2,suf:'%'}],
+       ['Gataway Family Set <span class="pill new">เปลี่ยนเป็นอัตโนมัติ</span>','ประมูลอัตโนมัติ','฿120','1.99 ~ 3.21<span class="sub">ช่วงคาดการณ์</span>',{n:360.00,dec:2},{n:0,dec:0},{n:0,dec:2},{n:0,dec:2},{n:0,dec:0},{n:40,dec:0},{n:1700,dec:0},{n:2.35,dec:2,suf:'%'}],
+       ['Baby C ฟ้า <span class="pill new">เปลี่ยนเป็นอัตโนมัติ</span>','ประมูลอัตโนมัติ','฿100','6.04 ~ 10.81<span class="sub">ช่วงคาดการณ์</span>',{n:42.75,dec:2},{n:0,dec:0},{n:0,dec:2},{n:0,dec:2},{n:0,dec:0},{n:25,dec:0},{n:554,dec:0},{n:4.51,dec:2,suf:'%'}],
+       ['Baby B ชมพู <span class="pill new">เปลี่ยนเป็นอัตโนมัติ</span>','ประมูลอัตโนมัติ','฿100','6.04 ~ 10.81<span class="sub">ช่วงคาดการณ์</span>',{n:26.38,dec:2},{n:0,dec:0},{n:0,dec:2},{n:0,dec:2},{n:0,dec:0},{n:2,dec:0},{n:459,dec:0},{n:0.44,dec:2,suf:'%'}]],
+      tot:['รวมรอบใหม่','—','฿940','—',{n:1521.96,dec:2},{n:965,dec:0},{n:0.63,dec:2},{n:0.63,dec:2},{n:1,dec:0},{n:332,dec:0},{n:10518,dec:0},{n:3.16,dec:2,suf:'%'}],
+      note:'<b>3 วันแรกใช้งบไปแค่ 54.0% ของที่ตั้งไว้</b> งบ ฿940 ต่อวัน คูณ 3 วัน = ฿2,820 แต่ใช้จริง ฿1,521.96 · <b>Swift Wrap เป็นแคมเปญเดียวที่ได้ออเดอร์</b> 1 ออเดอร์ ROAS 2.68 ยังต่ำกว่าช่วงคาดการณ์ 4.69 ~ 7.55 · <b>กลุ่มผ้าขนหนูกินงบมากสุด ฿732.83 แต่ยังไม่มีออเดอร์เลย</b> · Baby B ได้แค่ 2 คลิก CTR 0.44% ต่ำสุดของรอบ · <b>เทียบกับรอบเก่าตรง ๆ ไม่ได้</b> เพราะรอบใหม่มีข้อมูลแค่ 3 วันและยังอยู่ในช่วงเรียนรู้'},
+
+     {blk:{no:4,n:'รายการสินค้าในกลุ่มผ้าขนหนู รอบใหม่',t:'1–3 ธ.ค.',b:'3 วัน · เป้า ROAS 7.0'},
+      sub:'<b>รอบใหม่ถอด Feline และ Terrazzo ออก และเพิ่ม Grounded Grace เข้ามา</b> เหลือ 4 รายการ',
+      cols:['สินค้า','ค่าโฆษณา','ยอดขาย','ROAS','ออเดอร์','คลิก','การแสดงผล','CTR'],
+      dirs:[0,'nt','up','up','up','up','nt','up'],
+      rows:[
+       ['Gataway',{n:485.01,dec:2},{n:0,dec:0},{n:0,dec:2},{n:0,dec:0},{n:196,dec:0},{n:4033,dec:0},{n:4.86,dec:2,suf:'%'}],
+       ['Grounded Grace <span class="pill new">ตัวใหม่</span>',{n:84.64,dec:2},{n:0,dec:0},{n:0,dec:2},{n:0,dec:0},{n:11,dec:0},{n:675,dec:0},{n:1.63,dec:2,suf:'%'}],
+       ['Matha’s Favorite',{n:83.71,dec:2},{n:0,dec:0},{n:0,dec:2},{n:0,dec:0},{n:20,dec:0},{n:737,dec:0},{n:2.71,dec:2,suf:'%'}],
+       ['Four Elements',{n:79.48,dec:2},{n:0,dec:0},{n:0,dec:2},{n:0,dec:0},{n:10,dec:0},{n:601,dec:0},{n:1.66,dec:2,suf:'%'}]],
+      tot:['รวมแคมเปญ',{n:732.83,dec:2},{n:0,dec:0},{n:0,dec:2},{n:0,dec:0},{n:237,dec:0},{n:6046,dec:0},{n:3.92,dec:2,suf:'%'}],
+      note:'<b>Gataway กินงบ 66.2% ของกลุ่ม</b> ฿485.01 และได้ CTR 4.86% สูงสุดของกลุ่ม แต่ยังไม่มีออเดอร์ · <b>Grounded Grace ตัวใหม่ CTR 1.63% ต่ำสุดของกลุ่ม</b> ใช้งบไป ฿84.64 ใน 3 วัน · ทั้งกลุ่มยังไม่มีออเดอร์เลยใน 3 วันแรก · ผลรวมรายสินค้าได้ ฿732.84 ต่างจากยอดระดับกลุ่ม ฿732.83 อยู่ 1 สตางค์ จากการปัดเศษของ Shopee'}],
+
+    changes:[['30 พ.ย.','<b>รอบเก่าสิ้นสุดทั้ง 5 แคมเปญ</b> กลุ่มผ้าขนหนู · Swift Wrap · Gataway Family Set · Baby B · Baby C','ปิดตามกำหนดของรอบ 5–30 พ.ย.'],
+             ['1 ธ.ค.','<b>เปิดรอบใหม่ 5 แคมเปญ ถึง 31 ธ.ค.</b> งบรวม ฿940 ต่อวัน','<b>เปลี่ยนโฆษณารายสินค้าทั้ง 4 ตัวเป็นตั้งราคาประมูลอัตโนมัติ</b> · กลุ่มผ้าขนหนูถอด Feline และ Terrazzo ออก เพิ่ม Grounded Grace เข้ามา · <b>เอา Baby B และ Baby C กลับมายิงต่อ</b>']],
+
+    cal:{title:'ปฏิทินการแก้ไข · Shopee LUCK', note:'ปักหมุดเฉพาะเหตุการณ์ที่เกิดในเดือนธันวาคม · <b>เหตุการณ์ของวันที่ 27–30 พ.ย. ที่อยู่ในช่วงข้อมูลสัปดาห์นี้</b> 27 พ.ย. เติมเครดิต ฿20,000 · 30 พ.ย. รอบเก่าสิ้นสุดทั้ง 5 แคมเปญ',
+      mo:11, lastData:3,
+      events:{
+        1:[{t:'เปิดรอบใหม่ 5 แคมเปญ ถึง 31 ธ.ค.',k:'n'},{t:'เปลี่ยนรายสินค้าเป็นประมูลอัตโนมัติ',k:'s'},{t:'เพิ่ม Grounded Grace · ถอด Feline และ Terrazzo',k:'s'}]
+      },
+      legend:[['#E6EEFA','การแก้ไขแอด'],['#EAF3EC','เปิดรอบใหม่ · เติมเครดิต'],['#FDECEC','หยุด / สิ้นสุดรอบ'],['#FFF1DB','รอบประเมิน']]},
+
+    plan:{title:'Action Plan · Shopee LUCK', key:'shopee-w1dec',
+      note:'ติ๊กช่องซ้ายแล้วสถานะจะเปลี่ยนเป็น “เสร็จสิ้น” อัตโนมัติ · กรอกวันที่และหมายเหตุได้เอง',
+      rows:[
+       ['<b>ดูกลุ่มผ้าขนหนูรอบใหม่ให้ครบ 7 วัน</b><span class="sub">Gataway · Grounded Grace · Matha’s Favorite · Four Elements</span>',
+        '3 วันแรกใช้งบ ฿732.83 มากสุดในรอบ แต่ยังไม่มีออเดอร์เลยสักรายการ',
+        'รู้ว่ารายการที่เหลือทำยอดได้ไหม หลังถอด Feline กับ Terrazzo ออก',
+        {st:'todo'}],
+       ['<b>ตัดสินใจ Grounded Grace ตัวใหม่</b>',
+        '3 วันแรก CTR 1.63% ต่ำสุดของกลุ่ม ใช้งบไป ฿84.64 และยังไม่มีออเดอร์',
+        'รู้ว่าควรยิงต่อหรือถอดออกก่อนเผางบ',
+        {st:'todo'}],
+       ['<b>ดูผลการเปลี่ยนเป็นประมูลอัตโนมัติ</b><span class="sub">Swift Wrap · Gataway Family Set · Baby B · Baby C</span>',
+        'เปลี่ยนจากตั้งเป้า ROAS เองเป็นอัตโนมัติตั้งแต่ 1 ธ.ค. · 3 วันแรกได้ 1 ออเดอร์จาก Swift Wrap ตัวเดียว ROAS 2.68',
+        'รู้ว่าโหมดอัตโนมัติทำ ROAS ได้ดีกว่าตั้งเป้าเองไหม',
+        {st:'todo'}]
+      ]}}
+  ]},
+
+  /* ============================================================
+     ATELIER · Instagram
+     ============================================================ */
+  {name:'ATELIER', color:'#A32C63', sub:'Instagram', ch:[
+   {name:'IG ATELIER', key:'igat', dsub:'KPI · โครงสร้างรอบ · ผลรายโฆษณา', sub:'27–30 พ.ย. · 4 วัน · รอบ 17–30 พ.ย. · 2 แคมเปญ · ปลายทางเว็บไซต์', icon:'ig', color:'#A32C63', tag:['รอบจบ 30 พ.ย. · ต้นทุนแพงขึ้น','wt'],
+    kpi:[
+     {l:'ค่าโฆษณา',n:1245.78,dec:2,pre:'฿',cmp:{ar:'up',tone:-1,txt:'เฉลี่ยวันละ ฿311.45',from:'วันละ ฿279.65'}},
+     {l:'การดูแลนดิ้งเพจ<br><span style="font-weight:400;color:#9AA5B5">= ผลลัพธ์ที่ตั้งเป้าไว้</span>',n:1766,dec:0,suf:' ครั้ง',cmp:{ar:'dn',tone:-1,txt:'เฉลี่ยวันละ 442 ครั้ง',from:'วันละ 468 ครั้ง'}},
+     {l:'ต้นทุนต่อการดูแลนดิ้งเพจ',n:0.71,dec:2,pre:'฿',cmp:{ar:'up',tone:-1,txt:'แพงขึ้น ฿0.11',from:'฿0.60'}},
+     {l:'คลิกลิงก์',n:2112,dec:0,suf:' ครั้ง',cmp:{ar:'dn',tone:-1,txt:'เฉลี่ยวันละ 528 ครั้ง',from:'วันละ 556 ครั้ง'}},
+     {l:'CTR<br><span style="font-weight:400;color:#9AA5B5">คลิกลิงก์ ÷ การแสดงผล</span>',n:4.69,dec:2,suf:'%',cmp:{ar:'dn',tone:-1,txt:'ลดลง 0.24 จุด',from:'4.93%'}}],
+    kpiNote:'<b>สัปดาห์นี้มีข้อมูลแค่ 4 วัน (27–30 พ.ย.)</b> เพราะรอบ 17–30 พ.ย. จบลงวันที่ 30 พ.ย. และรอบใหม่ที่กำหนดไว้ 4 ธ.ค. ยังไม่ได้เริ่มยิง วันที่ 1–3 ธ.ค. จึงเป็น ฿0 · เทียบกับสัปดาห์ที่ 4 ของเดือนพฤศจิกายน (20–26 พ.ย. · 7 วันเต็ม) <b>ยอดรวมเทียบตรง ๆ ไม่ได้</b> แต่เทียบต้นทุนต่อหน่วย CTR และค่าเฉลี่ยต่อวันได้ · <b>เป้าหมายของแคมเปญคือการดูแลนดิ้งเพจบนเว็บไซต์ ไม่ใช่ยอดขาย</b> ช่องทางนี้จึงไม่มี ROAS · การแสดงผล 45,077 ครั้ง · การเข้าถึง 42,148 คน · ยังมีคนกดเข้าโปรไฟล์ IG 39 ครั้ง',
+    tables:[
+     {struct:true,label:'โครงสร้างแคมเปญ',agtag:'ชุดโฆษณา',
+      sub:'2 แคมเปญ แคมเปญละ 1 ชุดโฆษณา 1 โฆษณา · สัปดาห์นี้ไม่ได้เปลี่ยนการตั้งค่า · <b>ผลงานจริงดูที่ตารางผลรายโฆษณาด้านล่าง</b>',
+      cmp:{no:1,n:'ATL พ.ย.69 · Traffic · ปลายทางเว็บไซต์ · 2 แคมเปญ',s:[
+       {l:'วัตถุประสงค์',v:'ยอดการเข้าชม (Traffic)'},
+       {l:'เป้าหมายประสิทธิภาพ',v:'เพิ่มการดูแลนดิ้งเพจให้มากที่สุด',g:1},
+       {l:'ปลายทาง',v:'เว็บไซต์'},
+       {l:'งบต่อวัน',v:'฿150 / วัน / แคมเปญ'},
+       {l:'งบรวมต่อวัน',v:'฿300 / วัน'},
+       {l:'ระยะเวลา',v:'17 – 30 พ.ย. · 14 วัน'}]},
+      ags:[
+       {n:'กทม. 25-34<a href="https://www.instagram.com/p/De0islJkw4D/" target="_blank" rel="noopener" style="margin-left:9px;font-size:11.5px;font-weight:600;color:#2E5496;text-decoration:none;white-space:nowrap">ดูโพสต์ &#8599;</a><span class="sub">โฆษณา IG 23 ต.ค. ส.สถาปนิก 2 ม.</span>',s:[
+        {l:'พื้นที่ยิงแอด',v:'กรุงเทพฯ'},
+        {l:'อายุ',v:'25 – 34 ปี'},
+        {l:'กลุ่มเป้าหมาย',v:'กว้าง · ไม่ระบุความสนใจ'},
+        {l:'งบต่อวัน',v:'฿150 / วัน'},
+        {l:'การจัดอันดับคุณภาพ',v:'ต่ำกว่าค่าเฉลี่ย 35% ล่าง'},
+        {l:'อัตราการมีส่วนร่วม',v:'สูงกว่าค่าเฉลี่ย',g:1},
+        {l:'อัตราคอนเวอร์ชั่น',v:'ต่ำกว่าค่าเฉลี่ย 10% ล่าง'}]},
+       {n:'กทม.+ภูเก็ต 25-34<a href="https://www.instagram.com/p/DeQtSmVFAbt/" target="_blank" rel="noopener" style="margin-left:9px;font-size:11.5px;font-weight:600;color:#2E5496;text-decoration:none;white-space:nowrap">ดูโพสต์ &#8599;</a><span class="sub">โฆษณา IG 9 ต.ค. ดึกแค่ไหนไม่ท้อ</span>',s:[
+        {l:'พื้นที่ยิงแอด',v:'กรุงเทพฯ + ภูเก็ต'},
+        {l:'อายุ',v:'25 – 34 ปี'},
+        {l:'กลุ่มเป้าหมาย',v:'กว้าง · ไม่ระบุความสนใจ'},
+        {l:'งบต่อวัน',v:'฿150 / วัน'},
+        {l:'การจัดอันดับคุณภาพ',v:'ค่าเฉลี่ย'},
+        {l:'อัตราการมีส่วนร่วม',v:'สูงกว่าค่าเฉลี่ย',g:1},
+        {l:'อัตราคอนเวอร์ชั่น',v:'ต่ำกว่าค่าเฉลี่ย 10% ล่าง'}]}],
+      note:'งบที่ตั้งไว้ ฿300 ต่อวัน · 4 วันนี้ใช้จริงเฉลี่ยวันละ ฿311.45 เกินงบที่ตั้งไว้เล็กน้อย · <b>การจัดอันดับคุณภาพของโฆษณา 1 ตกจาก “ค่าเฉลี่ย” เป็น “ต่ำกว่าค่าเฉลี่ย 35% ล่าง”</b> ทั้งที่สัปดาห์ที่ 4 ยังเป็นค่าเฉลี่ยอยู่'},
+
+     {blk:{n:'ผลรายโฆษณา · ปลายทางเว็บไซต์',t:'27–30 พ.ย. 69',b:'4 วัน'},
+      sub:'ตัวเลขจากไฟล์ export ของ Meta · <b>การดูแลนดิ้งเพจ</b> นับเฉพาะคนที่กดแล้วหน้าเว็บโหลดขึ้นจริง ส่วน <b>CTR</b> คิดจากคลิกลิงก์ ไม่ใช่คลิกทั้งหมด',
+      cols:['โฆษณา','ค่าโฆษณา','ดูแลนดิ้งเพจ','ต้นทุน/การดู','การเข้าถึง','ความถี่','การแสดงผล','คลิกลิงก์','CTR'],
+      dirs:[0,'nt','up','dn','up','nt','nt','up','up'],
+      rows:[
+       ['โฆษณา 1 · ส.สถาปนิก 2 ม. (23 ต.ค.)<a href="https://www.instagram.com/p/De0islJkw4D/" target="_blank" rel="noopener" style="margin-left:9px;font-size:11.5px;font-weight:600;color:#2E5496;text-decoration:none;white-space:nowrap">ดูโพสต์ &#8599;</a><span class="sub">กรุงเทพฯ · 25–34 ปี</span>',{n:632.19,dec:2},{n:1121,dec:0},{n:0.56,dec:2},{n:21816,dec:0},{n:1.04,dec:2},{n:22705,dec:0},{n:1383,dec:0},{n:6.09,dec:2,suf:'%'}],
+       ['โฆษณา 2 · ดึกแค่ไหนไม่ท้อ (9 ต.ค.)<a href="https://www.instagram.com/p/DeQtSmVFAbt/" target="_blank" rel="noopener" style="margin-left:9px;font-size:11.5px;font-weight:600;color:#2E5496;text-decoration:none;white-space:nowrap">ดูโพสต์ &#8599;</a><span class="sub">กรุงเทพฯ + ภูเก็ต · 25–34 ปี</span>',{n:613.59,dec:2},{n:645,dec:0},{n:0.95,dec:2},{n:20332,dec:0},{n:1.10,dec:2},{n:22372,dec:0},{n:729,dec:0},{n:3.26,dec:2,suf:'%'}]],
+      tot:['รวม 2 โฆษณา',{n:1245.78,dec:2},{n:1766,dec:0},{n:0.71,dec:2},'—','—',{n:45077,dec:0},{n:2112,dec:0},{n:4.69,dec:2,suf:'%'}],
+      note:'<b>ส.สถาปนิก ถูกกว่าอีกตัว 1.7 เท่า</b> (฿0.56 เทียบ ฿0.95) และ CTR 6.09% เทียบ 3.26% ทั้งที่ยิงแค่กรุงเทพฯ · <b>แต่ทั้งคู่แพงขึ้นจากสัปดาห์ที่ 4</b> เดิมอยู่ที่ ฿0.49 และ ฿0.77 · <b>คลิกลิงก์ 2,112 ครั้ง แต่หน้าเว็บโหลดจริง 1,766 ครั้ง หายไป 16.4%</b> แย่ลงจากสัปดาห์ที่ 4 ที่หายไป 15.7% · ช่องการเข้าถึงรวมใส่ขีดไว้เพราะคนคนเดียวอาจเห็นทั้งสองโฆษณา'}],
+
+    changes:[['30 พ.ย.','<b>รอบ 17–30 พ.ย. สิ้นสุด</b> ทั้ง 2 โฆษณาหยุดยิง','วันที่ 1–3 ธ.ค. ค่าโฆษณา ฿0 · รอบใหม่กำหนดเริ่ม 4 ธ.ค. ตอนนี้ยังไม่ได้เริ่มยิง']],
+
+    cal:{title:'ปฏิทิน IG ATELIER · ธันวาคม 2569',
+      note:'ช่วงข้อมูลสัปดาห์นี้คือ 27–30 พ.ย. 2569 · <b>รอบ 17–30 พ.ย. สิ้นสุดวันที่ 30 พ.ย.</b> จึงไม่มีหมุดของรอบเก่าในปฏิทินเดือนธันวาคม · หมุด 4 ธ.ค. คือวันที่กำหนดเริ่มรอบใหม่ ซึ่งยังไม่ได้เริ่มยิง',
+      mo:11, lastData:3,
+      events:{
+        4:[{t:'กำหนดเริ่มรอบใหม่ · ยังไม่ได้เริ่ม',k:'m'}]
+      },
+      legend:[['#E6EEFA','การวางแผน / แก้ไขแอด'],['#EAF3EC','เริ่มรอบใหม่'],['#FDECEC','สิ้นสุดรอบ'],['#FFF1DB','รอบประเมิน']]},
+
+    plan:{title:'Action Plan · IG ATELIER', key:'igat-w1dec',
+      note:'ติ๊กช่องซ้ายแล้วสถานะจะเปลี่ยนเป็น “เสร็จสิ้น” อัตโนมัติ · กรอกวันที่และหมายเหตุได้เอง',
+      rows:[
+       ['<b>เริ่มรอบใหม่ 4 ธ.ค.</b>',
+        'รอบเก่าจบ 30 พ.ย. ตอนนี้เว้นไม่ได้ยิงมาแล้ว 3 วัน (1–3 ธ.ค.)',
+        'ไม่เสียวันยิงเพิ่มไปมากกว่านี้',
+        {st:'todo',rm:'กำหนด 4 ธ.ค.'}],
+       ['<b>ยิงแอด 2 โพสต์ใหม่</b>' +
+        '<span class="sub">โพสต์ 1<a href="https://www.instagram.com/p/DfOaIWHE0d-/" target="_blank" rel="noopener" style="margin-left:9px;font-size:11.5px;font-weight:600;color:#2E5496;text-decoration:none;white-space:nowrap">ดูโพสต์ &#8599;</a></span>' +
+        '<span class="sub">โพสต์ 2<a href="https://www.instagram.com/p/Dflm8RkmUlK/" target="_blank" rel="noopener" style="margin-left:9px;font-size:11.5px;font-weight:600;color:#2E5496;text-decoration:none;white-space:nowrap">ดูโพสต์ &#8599;</a></span>',
+        'รอบใหม่ 4 ธ.ค. เปลี่ยนมาใช้ 2 โพสต์นี้แทน 2 โพสต์เดิมของรอบ 17–30 พ.ย.',
+        'ได้ครีเอทีฟใหม่มาวัดผลเทียบกับ 2 โพสต์เดิม',
+        {st:'todo'}]
+      ]}}
+  ]}
+ ]}
+];
+
+/* ---------- ลำดับช่องทางที่ใช้แสดงผล: Website WPC · Shopee LUCK · IG ATELIER ---------- */
+var BIZORDER = ['Website WPC','LUCK Thailand','ATELIER'];
+WEEKS.forEach(function(w){
+  w.biz.sort(function(a,b){ return BIZORDER.indexOf(a.name) - BIZORDER.indexOf(b.name); });
+});
+
+/* ---------- แท็บ 2 · Monthly Summary ---------- */
+const MONTH = {
+ range:'ธันวาคม 2569 · ทั้งเดือน',
+
+ /* ---------- ก้อนที่ 1 · ค่าโฆษณาสะสมทุกช่องทาง ---------- */
+ spendTitle:'ค่าโฆษณาสะสมทุกช่องทาง',
+ spendSub:'สะสมสัปดาห์ที่ 1 · ตามช่วงข้อมูลของแต่ละช่องทาง',
+ spendTotal:'฿6,790.94',
+
+ /* ---------- ตารางค่าโฆษณาแยกรายสัปดาห์ ---------- */
+ wkCols:['Website WPC','Shopee LUCK','IG ATELIER'],
+ wkRows:[
+  {n:'Week 1', r:'ตามช่วงข้อมูล', v:[1687.51, 3857.65, 1245.78], t:6790.94},
+  {n:'Week 2', wait:1, v:[null, null, null], t:null},
+  {n:'Week 3', wait:1, v:[null, null, null], t:null},
+  {n:'Week 4', wait:1, v:[null, null, null], t:null}
+ ],
+ wkTotal:[1687.51, 3857.65, 1245.78],
+ wkGrand:6790.94,
+
+ /* ---------- การ์ดแยกช่องทางของเดือนนี้ ---------- */
+ chTitle:'ค่าโฆษณาเดือนนี้ แยกตามช่องทาง',
+ chSub:'ธันวาคม 2569 · สัปดาห์ที่ 1',
+ chCards:[
+  {n:'Shopee LUCK',  c:'#2E5496', v:3857.65, pct:56.8},
+  {n:'Website WPC',  c:'#5B4BA8', v:1687.51, pct:24.8},
+  {n:'IG ATELIER',   c:'#A32C63', v:1245.78, pct:18.3}
+ ],
+
+ /* ---------- ค่าโฆษณาย้อนหลังรายเดือน ---------- */
+ histTitle:'ค่าโฆษณาย้อนหลังรายเดือน',
+ histSub:'ยอดที่ถูกตัดจริงของแต่ละเดือน · เดือน ต.ค. ปิดครบทั้งเดือนแล้ว · เดือน พ.ย. ยังปิดไม่ครบ',
+ histCols:['Shopee LUCK','Website WPC','IG LUCK','IG ATELIER','TikTok LUCK','Shopee WPC BATTERY'],
+ histRows:[
+  {m:'ก.ค. 69', v:[9537.03, null, null, null, null, null], t:9537.03},
+  {m:'ส.ค. 69', v:[3695.68, 3737.58, null, null, 1400.27, null], t:8833.53},
+  {m:'ก.ย. 69', v:[17424.19, 5000.00, 5696.51, 5513.34, 0, null], t:33634.04},
+  {m:'ต.ค. 69', r:'ครบทั้งเดือน', v:[21545.04, 7599.28, 0, 4907.68, 0, 2698.11], t:36750.11},
+  {m:'พ.ย. 69', r:'สัปดาห์ที่ 1–4', v:[19726.94, 7348.85, 0, 7471.87, 0, 2659.24], t:37206.90},
+  {m:'ธ.ค. 69', r:'สัปดาห์ที่ 1', v:[3857.65, 1687.51, 0, 1245.78, 0, 0], t:6790.94, now:1}
+ ],
+ histNote:'<b>ยอด ธ.ค. สัปดาห์ที่ 1 ซ้ำกับเดือน พ.ย. บางส่วน</b> เพราะข้อมูลเริ่ม 27 พ.ย. · นับเฉพาะ 1–3 ธ.ค. จะเหลือ ฿2,280.03 · <b>เดือน พ.ย. ยังปิดไม่ครบ</b> ขาดวันที่ 27–30 พ.ย. อีก ฿4,510.91 · Shopee WPC BATTERY หยุดยิงแล้ว คงคอลัมน์ไว้เพราะมีประวัติ · เดือนที่ขึ้น — คือยังไม่ได้ยิง',
+};
+
+/* ============================================================
+   RENDER
+   ============================================================ */
+function ic(n,c){return '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="'+(c||'currentColor')+'" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'+(ICONS[n]||'')+'</svg>';}
+function fmt(n,d){if(n===null||n===undefined||isNaN(n))return '—';
+  return Number(n).toLocaleString('en-US',{minimumFractionDigits:d||0,maximumFractionDigits:d||0});}
+function vtxt(o){
+  var neg=(typeof o.n==='number'&&o.n<0);
+  return (neg?'−':'')+(o.pre||'')+fmt(Math.abs(o.n),o.dec)+(o.suf||'');
+}
+function cellHTML(c){
+  if(c===null||c===undefined)return '<td>—</td>';
+  if(typeof c==='string')return '<td>'+c+'</td>';
+  return '<td>'+vtxt(c)+'</td>';
+}
+
+/* ---- การ์ด KPI ---- */
+function arrow(a){return a==='up'?'▲ ':(a==='dn'?'▼ ':'● ');}
+function toneCls(t){return t>0?'up':(t<0?'dn':'nt');}
+function kpiRow(ch){
+  if(!ch.kpi||!ch.kpi.length)return ch.kpiNote?'<div class="kpinote">'+ch.kpiNote+'</div>':'';
+  var h='<div class="kpis">'+ch.kpi.map(function(k){
+    var d=k.cmp
+      ? '<span class="dl '+toneCls(k.cmp.tone)+'">'+arrow(k.cmp.ar)+k.cmp.txt+' <span class="from">จาก '+k.cmp.from+'</span></span>'
+      : (k.note ? '<span class="dl first">'+k.note+'</span>' : '<span class="dl first">ไม่มีให้เทียบ</span>');
+    return '<div class="kpi"><div class="kl">'+k.l+'</div>'+
+           '<div class="kv">'+(k.pre||'')+fmt(k.n,k.dec)+(k.suf||'')+'</div><div>'+d+'</div></div>';
+  }).join('')+'</div>';
+  if(ch.kpiNote)h+='<div class="kpinote">'+ch.kpiNote+'</div>';
+  return h;
+}
+
+/* ---- การ์ดเทียบเดือนก่อน (MoM) ---- */
+function vsHTML(v){
+  if(!v)return '';
+  var h='<div class="sec"><div class="sh">'+ic('chart')+' '+v.label+'</div>';
+  if(v.sub)h+='<div class="ss">'+v.sub+'</div>';
+  h+='<div class="vs">'+v.items.map(function(i){
+    var cls=toneCls(i.d), ar=arrow(i.ar);
+    return '<div class="vsc"><div class="vl">'+i.l+'</div>'+
+           '<div class="vr"><span class="vnow">'+i.now+'</span><span class="vold">ก.ย. '+i.old+'</span></div>'+
+           '<div class="vd '+cls+'">'+ar+i.dt+'</div></div>';
+  }).join('')+'</div></div>';
+  return h;
+}
+
+/* ---- ตาราง ---- */
+function tableGrid(t,extra){
+  var h='<div class="tw"><table'+(t.minw?' style="min-width:'+t.minw+'px"':'')+'><thead><tr>'+
+        t.cols.map(function(c){return '<th>'+c+'</th>';}).join('')+'</tr></thead><tbody>';
+  t.rows.forEach(function(r){ h+='<tr>'+r.map(cellHTML).join('')+'</tr>'; });
+  if(t.tot)h+='<tr class="tot">'+t.tot.map(cellHTML).join('')+'</tr>';
+  if(extra)h+=extra;
+  return h+'</tbody></table></div>';
+}
+var HINTCOL=null;
+function hintHTML(up,dn){
+  if(!up.length&&!dn.length)return '';
+  return '<div class="hint">'+
+     (up.length?'<span><b>ยิ่งมากยิ่งดี</b> '+up.join(' · ')+'</span>':'')+
+     (dn.length?'<span><b>ยิ่งน้อยยิ่งดี</b> '+dn.join(' · ')+'</span>':'')+'</div>';
+}
+function hintLine(t){
+  var up=[],dn=[];
+  (t.dirs||[]).forEach(function(x,i){ if(x==='up')up.push(t.cols[i]); else if(x==='dn')dn.push(t.cols[i]); });
+  if(!up.length&&!dn.length)return '';
+  if(HINTCOL){
+    up.forEach(function(x){ if(HINTCOL.up.indexOf(x)<0)HINTCOL.up.push(x); });
+    dn.forEach(function(x){ if(HINTCOL.dn.indexOf(x)<0)HINTCOL.dn.push(x); });
+    return '';
+  }
+  return hintHTML(up,dn);
+}
+function tableHTML(t){
+  var h='<div class="sec">';
+  if(t.blk){
+    h+='<div class="blkh">'+(t.blk.no?'<span class="blkno">'+t.blk.no+'</span>':'')+
+       '<span class="blkn">'+t.blk.n+'</span>'+
+       (t.blk.t?'<span class="blkt">'+t.blk.t+'</span>':'')+
+       (t.blk.b?'<span class="blkb">'+t.blk.b+'</span>':'')+'</div>';
+  } else {
+    h+='<div class="sh">'+ic('chart')+' '+t.label+'</div>';
+  }
+  if(t.sub)h+='<div class="ss">'+t.sub+'</div>';
+  if(t.coll){
+    var c=t.coll;
+    h+='<div class="exstand"><button class="exbtn" data-ex="'+c.id+'">'+
+       '<span class="exar">▸</span> '+c.label+' <span class="excount">'+c.count+'</span></button></div>'+
+       '<div class="expanel2" id="ex-'+c.id+'" hidden>'+
+       (c.table.sub?'<div class="ss" style="margin:0 0 9px">'+c.table.sub+'</div>':'')+
+       tableGrid(c.table)+hintLine(c.table)+
+       (c.table.note?'<div class="note">'+c.table.note+'</div>':'')+'</div>';
+    return h+'</div>';
+  }
+  var extra='';
+  if(t.expand){
+    var e=t.expand, n=t.cols.length;
+    extra='<tr class="exrow"><td colspan="'+n+'"><button class="exbtn" data-ex="'+e.id+'">'+
+          '<span class="exar">▸</span> '+e.label+' <span class="excount">'+e.count+'</span></button></td></tr>'+
+          '<tr class="expanel" id="ex-'+e.id+'" hidden><td colspan="'+n+'">'+
+          (e.table.sub?'<div class="ss" style="margin:2px 0 9px">'+e.table.sub+'</div>':'')+
+          tableGrid(e.table)+hintLine(e.table)+'</td></tr>';
+  }
+  h+=tableGrid(t,extra)+hintLine(t);
+  if(t.note)h+='<div class="note">'+t.note+'</div>';
+  return h+'</div>';
+}
+
+/* ---- โครงสร้างแคมเปญ (การ์ด) ---- */
+function statStrip(arr,cls){
+  return '<div class="'+cls+'">'+arr.map(function(s){
+    return '<div class="csst'+(s.g?' good':'')+'"><div class="l">'+s.l+'</div>'+
+           '<div class="v">'+(typeof s.v==='string'?s.v:vtxt(s.v))+'</div></div>';
+  }).join('')+'</div>';
+}
+function structHTML(t){
+  var h='<div class="sec"><div class="sh">'+ic('chart')+' '+t.label+'</div>';
+  if(t.sub)h+='<div class="ss">'+t.sub+'</div>';
+  var solo=(t.ags.length===1);
+  h+='<div class="cstr"><div class="cshd">'+
+     (t.cmp.no?'<span class="blkno">'+t.cmp.no+'</span>':'')+
+     '<span class="csnm">'+t.cmp.n+'</span>'+
+     '<span class="cstag">แคมเปญ</span></div>'+statStrip(t.cmp.s,'csstats');
+  h+='<div class="csagw">'+t.ags.map(function(a){
+    var x='<div class="csag"><div class="csaghd"><span class="csagnm">'+a.n+'</span>'+
+          '<span class="csagtag">'+(t.agtag||'Ad Group')+'</span>'+
+          (solo?'<span class="csagsame">กลุ่มเดียวในแคมเปญนี้ · ตัวเลขเท่ากับระดับแคมเปญ</span>':'')+'</div>';
+    if(!solo)x+=statStrip(a.s,'csstats ag');
+    if(a.kw){
+      x+='<button class="exbtn" data-ex="'+a.kw.id+'"><span class="exar">▸</span> Keywords '+
+         '<span class="excount">'+a.kw.count+'</span></button>'+
+         '<div class="cskwp" id="ex-'+a.kw.id+'" hidden>'+
+         (a.kw.table.sub?'<div class="ss" style="margin:0 0 9px">'+a.kw.table.sub+'</div>':'')+
+         tableGrid(a.kw.table)+hintLine(a.kw.table)+'</div>';
+    }
+    return x+'</div>';
+  }).join('')+'</div></div>';
+  if(t.note)h+='<div class="note">'+t.note+'</div>';
+  return h+'</div>';
+}
+
+/* ---- แผนยิงแอด IG ---- */
+function ipostHTML(o){
+  var img = IMGS[o.img]
+    ? '<div class="ipimg"><span class="iprk">'+o.rk+'</span><img src="'+IMGS[o.img]+'" alt="'+o.alt+'">'+
+      '<span class="ipb '+o.bk+'">'+o.b+'</span></div>'
+    : '<div class="ipimg ph"><span class="iprk">'+o.rk+'</span>'+
+      '<div class="ipph"><b>รอรูปโพสต์</b>กดปุ่ม เปิดโพสต์ แล้วแคปรูปมาให้<br>เดี๋ยวใส่ให้ในรอบถัดไป</div>'+
+      '<span class="ipb '+o.bk+'">'+o.b+'</span></div>';
+  return '<div class="ipost">'+img+
+    '<div class="ipbody"><div class="iptop"><div><div class="iptitle">'+o.t+'</div>'+
+    '<div class="ipmeta">'+o.meta+'</div><span class="iptag">'+o.tag+'</span></div>'+
+    '<a class="ipbtn" href="'+o.url+'" target="_blank" rel="noopener">เปิดโพสต์ ↗</a></div>'+
+    '<div class="ipmets">'+o.mets.map(function(m){
+      return '<div'+(m.hi?' class="hi"':'')+'><div class="m">'+m.m+'</div><div class="v">'+m.v+'</div></div>';
+    }).join('')+'</div>'+
+    (o.mnote?'<div class="ipmnote">'+o.mnote+'</div>':'')+
+    '<div class="iprows">'+o.rows.map(function(r){
+      return '<div class="iprow"><div class="lab">'+r[0]+'</div><div class="val">'+r[1]+'</div></div>';
+    }).join('')+'</div></div></div>';
+}
+function igPlanHTML(p,key){
+  var h='';
+  if(p.banner)h+='<div class="sec" style="border-top:0;padding-bottom:0"><div class="note warn" style="margin-top:0">'+p.banner+'</div></div>';
+  h+='<div class="sec"><div class="igacct"><h2>'+p.acct.h+'</h2>'+
+     '<div class="ighandle">'+p.acct.handle+'</div><div class="igsets">'+
+     p.acct.sets.map(function(s){
+       return '<div class="igset'+(s.hi?' hi':'')+'"><div class="k">'+s.k+'</div>'+
+              '<div class="v">'+s.v+'</div><div class="n">'+s.n+'</div></div>';
+     }).join('')+'</div></div></div>';
+  var ps='';
+  if(p.postsSub)ps+='<div class="ss">'+p.postsSub+'</div>';
+  if(p.opts){
+    ps+='<div class="optsel">'+p.opts.map(function(o,i){
+      return '<button class="optbtn'+(i===0?' on':'')+'" data-opt="'+o.id+'" data-grp="'+key+'">'+
+             '<div class="o1">'+o.n+(o.rec?'<span class="optrec">ผมแนะนำ</span>':'')+'</div>'+
+             '<div class="o2">'+o.t+'</div></button>';
+    }).join('')+'</div>';
+    ps+=p.opts.map(function(o,i){
+      return '<div class="optpane" id="opt-'+key+'-'+o.id+'"'+(i===0?'':' hidden')+'>'+
+             '<div class="optd">'+o.d+'</div>'+o.posts.map(ipostHTML).join('')+'</div>';
+    }).join('');
+  } else {
+    ps+=p.posts.map(ipostHTML).join('');
+  }
+  if(p.note)ps+='<div class="note">'+p.note+'</div>';
+  if(p.dropped)ps+='<div class="note warn">'+p.dropped+'</div>';
+
+  h+='<div class="sec">';
+  if(p.collapse){
+    var c=p.collapse;
+    h+='<div class="sh">'+ic('tag')+' '+p.postsTitle+'</div>'+
+       (c.note?'<div class="ss">'+c.note+'</div>':'')+
+       '<div class="exstand"><button class="exbtn" data-ex="'+c.id+'"><span class="exar">▸</span> '+
+       c.label+' <span class="excount">'+c.count+'</span></button></div>'+
+       '<div class="expanel2" id="ex-'+c.id+'" hidden>'+ps+'</div>';
+  } else {
+    h+='<div class="sh">'+ic('tag')+' '+p.postsTitle+'</div>'+ps;
+  }
+  return h+'</div>';
+}
+
+/* ---- ปฏิทินของแต่ละช่องทาง ---- */
+function calHTML(c){
+  if(!c)return '';
+  /* เดือนของปฏิทิน · ตั้งค่าได้ที่ก้อน cal ของแต่ละช่องทาง (y = ปี ค.ศ. · mo = เดือนแบบ 0–11) · ค่าเริ่มต้นคือ พ.ย. 2026 */
+  var CY=(c.y!==undefined?c.y:2026), CM=(c.mo!==undefined?c.mo:10);
+  var NDAYS=new Date(CY,CM+1,0).getDate();
+  var DOW=['อา','จ','อ','พ','พฤ','ศ','ส'], first=new Date(CY,CM,1).getDay();
+  var h='<div class="sec"><div class="sh">'+ic('cal')+' '+c.title+'</div><div class="ss">'+c.note+'</div><div class="calgrid">';
+  DOW.forEach(function(d){h+='<div class="cdow">'+d+'</div>';});
+  for(var i=0;i<first;i++)h+='<div class="cday off"></div>';
+  for(var d=1;d<=NDAYS;d++){
+    var ev=c.events[d]||[];
+    var off=(d>c.lastData&&ev.length===0)?' off':'';
+    h+='<div class="cday'+off+'"><div class="dn">'+d+'</div>'+
+       ev.map(function(e){return '<div class="ev '+e.k+'">'+e.t+'</div>';}).join('')+'</div>';
+  }
+  h+='</div><div class="callg">'+c.legend.map(function(l){
+      return '<span><i style="background:'+l[0]+'"></i>'+l[1]+'</span>';
+    }).join('')+'<span style="color:#9AA5B5">วันที่จางคือยังไม่มีข้อมูล</span></div></div>';
+  return h;
+}
+
+/* ---- Action Plan ของแต่ละช่องทาง ---- */
+var ST_OPTS=[['todo','ยังไม่ดำเนินการ'],['doing','ดำเนินการ'],['done','เสร็จสิ้น']];
+function planHTML(p,key){
+  if(!p)return '';
+  if(!p.rows||!p.rows.length){
+    return '<div class="sec"><div class="sh">'+ic('check')+' '+p.title+'</div>'+
+           '<div class="phbox">'+ic('check')+'<div><b>สัปดาห์นี้ไม่มีงาน</b><span>'+
+           (p.empty||'สัปดาห์นี้ไม่มีงานที่ต้องทำ')+'</span></div></div></div>';
+  }
+  var d=planState(key);
+  var h='<div class="sec"><div class="sh">'+ic('check')+' '+p.title+'</div>';
+  if(p.note)h+='<div class="ss">'+p.note+'</div>';
+  h+='<div class="tw"><table style="min-width:1120px"><thead><tr>'+
+     '<th style="width:38px"></th><th style="text-align:left">งานที่ต้องทำ</th>'+
+     '<th style="text-align:left">สาเหตุ</th><th style="text-align:left">ผลลัพธ์ที่คาด</th>'+
+     '<th style="text-align:left;width:140px">สถานะ</th>'+
+     '<th style="text-align:left;width:122px">วันที่ทำจริง</th><th style="text-align:left;width:110px">หมายเหตุ</th></tr></thead><tbody>';
+  p.rows.forEach(function(row,i){
+    var id=key+'-'+i, def=row[3]||{}, v=d[id]||{};
+    var cur=v.st||def.st||'todo', on=cur==='done';
+    var vdt=(v.dt!==undefined?v.dt:(def.dt||''));
+    var vrm=(v.rm!==undefined?v.rm:(def.rm||''));
+    h+='<tr><td style="text-align:center"><input type="checkbox" class="apck" data-id="'+id+'" data-key="'+key+'"'+(on?' checked':'')+'></td>'+
+       '<td class="aptask'+(on?' done':'')+'">'+row[0]+'</td>'+
+       '<td class="apwhy">'+(row[1]||'—')+'</td>'+
+       '<td class="apres">'+(row[2]||'—')+'</td>'+
+       '<td style="text-align:left"><select class="apsel st-'+cur+'" data-id="'+id+'" data-key="'+key+'">'+
+         ST_OPTS.map(function(o){return '<option value="'+o[0]+'"'+(o[0]===cur?' selected':'')+'>'+o[1]+'</option>';}).join('')+
+       '</select></td>'+
+       '<td style="text-align:left"><input type="date" class="apin apdate" data-f="dt" data-id="'+id+'" data-key="'+key+'" value="'+vdt+'"></td>'+
+       '<td style="text-align:left"><input type="text" class="apin wide" data-f="rm" data-id="'+id+'" data-key="'+key+'" value="'+String(vrm).replace(/"/g,'&quot;')+'"></td></tr>';
+  });
+  h+='</tbody></table></div><div class="foot" style="padding-top:8px">สถานะที่เห็นตอนเปิดไฟล์ ฝังมากับไฟล์แล้ว ทุกคนที่เปิดจะเห็นเหมือนกัน · ถ้าแก้เพิ่มเอง จะเก็บไว้ในเบราว์เซอร์เครื่องที่แก้เท่านั้น คนอื่นไม่เห็น · อยากให้ทีมเห็นด้วย ส่งข้อความมา เดี๋ยวฝังลงไฟล์ให้</div></div>';
+  return h;
+}
+/* ---- แผนเดือนถัดไปของแต่ละช่องทาง ---- */
+function novHTML(p){
+  if(!p||!p.rows||!p.rows.length)return '';
+  var key=p.key, d=planState(key);
+  var h='<div class="sec"><div class="sh">'+ic('check')+' '+p.title+'</div>';
+  if(p.note)h+='<div class="ss">'+p.note+'</div>';
+  h+='<div class="tw"><table style="min-width:1000px"><thead><tr>'+
+     '<th style="width:38px"></th><th style="text-align:left;width:200px">งาน</th>'+
+     '<th style="text-align:left;min-width:320px">รายละเอียด</th>'+
+     '<th style="text-align:left;width:140px">สถานะ</th>'+
+     '<th style="text-align:left;width:122px">วันที่ทำจริง</th><th style="text-align:left;width:110px">หมายเหตุ</th></tr></thead><tbody>';
+  p.rows.forEach(function(row,i){
+    var id=key+'-'+i, v=d[id]||{}, cur=v.st||'todo', on=cur==='done';
+    h+='<tr><td style="text-align:center"><input type="checkbox" class="apck" data-id="'+id+'" data-key="'+key+'"'+(on?' checked':'')+'></td>'+
+       '<td class="aptask'+(on?' done':'')+'">'+row[0]+'</td>'+
+       '<td class="apwhy">'+(row[1]||'—')+'</td>'+
+       '<td style="text-align:left"><select class="apsel st-'+cur+'" data-id="'+id+'" data-key="'+key+'">'+
+         ST_OPTS.map(function(o){return '<option value="'+o[0]+'"'+(o[0]===cur?' selected':'')+'>'+o[1]+'</option>';}).join('')+
+       '</select></td>'+
+       '<td style="text-align:left"><input type="date" class="apin apdate" data-f="dt" data-id="'+id+'" data-key="'+key+'" value="'+(v.dt||'')+'"></td>'+
+       '<td style="text-align:left"><input type="text" class="apin" style="width:96px" data-f="rm" data-id="'+id+'" data-key="'+key+'" value="'+String(v.rm||'').replace(/"/g,'&quot;')+'"></td></tr>';
+  });
+  return h+'</tbody></table></div></div>';
+}
+function planState(key){try{return JSON.parse(localStorage.getItem('apfield-2569-12-v1-'+key)||'{}');}catch(e){return {};}}
+function planSave(key,s){try{localStorage.setItem('apfield-2569-12-v1-'+key,JSON.stringify(s));}catch(e){}}
+function planSet(key,id,patch){var s=planState(key); s[id]=Object.assign({},s[id]||{},patch); planSave(key,s); return s[id];}
+
+/* ---- ช่องทาง ---- */
+function channelHTML(ch){
+  var h='<div class="ch"><div class="chhead">'+
+    '<div class="chicon" style="background:'+ch.color+'">'+ic(ch.icon,'#fff')+'</div>'+
+    '<div class="chname">'+ch.name+'<small>'+((ch.bizName&&ch.bizName!==ch.name)?ch.bizName+' · ':'')+ch.sub+'</small></div>';
+  if(ch.tag)h+='<div class="chtag tg-'+ch.tag[1]+'">'+ch.tag[0]+'</div>';
+  h+='</div>';
+
+  var d='';
+  HINTCOL={up:[],dn:[]};
+  if(ch.igplan){
+    d=igPlanHTML(ch.igplan,ch.key);
+  } else {
+    d=kpiRow(ch)+vsHTML(ch.vs);
+    (ch.tables||[]).forEach(function(t){d+=(t.struct?structHTML(t):tableHTML(t));});
+    if(ch.changes&&ch.changes.length){
+      d+='<div class="sec"><div class="sh">'+ic('cal')+' สิ่งที่ปรับระหว่างสัปดาห์</div><div class="tw"><table class="chg" style="min-width:700px"><thead><tr><th style="width:92px">วันที่</th><th style="text-align:left">การเปลี่ยนแปลง</th><th style="text-align:left">ผลที่ตามมา</th></tr></thead><tbody>'+
+        ch.changes.map(function(c){return '<tr><td><b>'+c[0]+'</b></td>'+
+          '<td style="text-align:left;white-space:normal;font-weight:500;color:#3E4A5C">'+c[1]+'</td>'+
+          '<td style="text-align:left;white-space:normal;font-weight:500;color:#3E4A5C">'+(c[2]||'—')+'</td></tr>';}).join('')+
+        '</tbody></table></div></div>';
+    }
+    if(ch.notes&&ch.notes.length){
+      d+='<div class="sec">'+ch.notes.map(function(n){return '<div class="note '+(n.k||'')+'">'+n.t+'</div>';}).join('')+'</div>';
+    }
+  }
+
+  var hf=hintHTML(HINTCOL.up,HINTCOL.dn);
+  HINTCOL=null;
+  if(hf)d+='<div class="hintfoot">'+hf+'</div>';
+  /* ---- ช่องทางที่ตั้ง nosub ไว้ จะไม่แยกแท็บย่อย แสดงเนื้อหาไหลยาวหน้าเดียว ---- */
+  if(ch.nosub){
+    return h+'<div class="subpane">'+d+calHTML(ch.cal)+planHTML(ch.plan,(ch.plan&&ch.plan.key)||ch.key)+novHTML(ch.nov)+'</div></div>';
+  }
+  var nTask=(ch.plan&&ch.plan.rows)?ch.plan.rows.length:0;
+  var psub=ch.nov?'ปฏิทิน · Action Plan เดือน 11':(ch.psub||('ปฏิทิน · เช็คลิสต์ '+nTask+' งาน'));
+  h+='<div class="subsel">'+
+     '<button class="subbtn on" data-sub="d" data-ch="'+ch.key+'">'+
+       '<span class="sic">'+ic('chart')+'</span><span>'+
+       '<span class="s1">'+(ch.igplan?'แผนยิงแอด':'ข้อมูลแคมเปญ')+'</span>'+
+       '<span class="s2">'+(ch.dsub||'')+'</span></span></button>'+
+     '<button class="subbtn" data-sub="p" data-ch="'+ch.key+'">'+
+       '<span class="sic">'+ic('check')+'</span><span>'+
+       '<span class="s1">Action Plan</span>'+
+       '<span class="s2">'+psub+'</span></span></button></div>'+
+     '<div class="subpane" id="sub-'+ch.key+'-d">'+d+'</div>'+
+     '<div class="subpane" id="sub-'+ch.key+'-p" hidden>'+calHTML(ch.cal)+planHTML(ch.plan,(ch.plan&&ch.plan.key)||ch.key)+novHTML(ch.nov)+'</div>';
+  return h+'</div>';
+}
+
+/* ---- แท็บรายสัปดาห์ ---- */
+var curWeek=0, curCh=0;
+function flatCh(w){
+  var out=[];
+  w.biz.forEach(function(b){ b.ch.forEach(function(c){ var o=Object.assign({},c); o.bizName=b.name; out.push(o); }); });
+  return out;
+}
+function weekPane(){
+  var w=WEEKS[curWeek], list=flatCh(w), h='';
+  if(curCh>=list.length)curCh=0;
+
+  /* ---- ช่องทางที่ตั้ง noweek ไว้ จะไม่แบ่งรายสัปดาห์ · ใช้ข้อมูลของสัปดาห์ล่าสุดที่มี ---- */
+  var cur=list[curCh];
+  if(cur&&cur.noweek){
+    var lastList=flatCh(WEEKS[WEEKS.length-1]);
+    for(var q=0;q<lastList.length;q++){ if(lastList[q].key===cur.key){ cur=lastList[q]; break; } }
+    return channelHTML(cur);
+  }
+  h+='<div class="wsel">'+WEEKLIST.map(function(x){
+    var off=(x.i===undefined);
+    return '<button class="wbtn'+(!off&&x.i===curWeek?' on':'')+(off?' off':'')+'"'+
+           (off?' disabled':' data-w="'+x.i+'"')+'><div class="wt">'+x.n+'</div>'+
+           (x.r?'<div class="wr">'+x.r+'</div>':'')+'</button>';
+  }).join('')+'</div>';
+  h+='<div class="card" style="padding:14px 18px"><div class="sh">'+ic('layers')+' '+w.n+' · '+w.full+'</div><div class="ss" style="margin-bottom:0">'+w.head+'</div></div>';
+  h+=channelHTML(list[curCh]);
+  return h;
+}
+function bindWeek(){
+  document.querySelectorAll('.wbtn[data-w]').forEach(function(b){
+    b.onclick=function(){var ck=(flatCh(WEEKS[curWeek])[curCh]||{}).key; curWeek=+b.getAttribute('data-w'); var nl=flatCh(WEEKS[curWeek]), ni=0; nl.forEach(function(c,i){if(c.key===ck)ni=i;}); curCh=ni; draw();window.scrollTo({top:0,behavior:'smooth'});};
+  });
+  document.querySelectorAll('.exbtn').forEach(function(b){
+    b.onclick=function(){
+      var p=document.getElementById('ex-'+b.getAttribute('data-ex'));
+      var open=p.hasAttribute('hidden');
+      if(open)p.removeAttribute('hidden'); else p.setAttribute('hidden','');
+      b.querySelector('.exar').textContent=open?'▾':'▸';
+      b.classList.toggle('on',open);
+    };
+  });
+  document.querySelectorAll('.subbtn').forEach(function(b){
+    b.onclick=function(){
+      var k=b.getAttribute('data-ch');
+      document.querySelectorAll('.subbtn[data-ch="'+k+'"]').forEach(function(x){
+        x.classList.toggle('on', x===b);
+        var pane=document.getElementById('sub-'+k+'-'+x.getAttribute('data-sub'));
+        if(pane){ if(x===b)pane.removeAttribute('hidden'); else pane.setAttribute('hidden',''); }
+      });
+    };
+  });
+  document.querySelectorAll('.optbtn').forEach(function(b){
+    b.onclick=function(){
+      var g=b.getAttribute('data-grp');
+      document.querySelectorAll('.optbtn[data-grp="'+g+'"]').forEach(function(x){
+        x.classList.toggle('on', x===b);
+        var pane=document.getElementById('opt-'+g+'-'+x.getAttribute('data-opt'));
+        if(pane){ if(x===b)pane.removeAttribute('hidden'); else pane.setAttribute('hidden',''); }
+      });
+    };
+  });
+  document.querySelectorAll('.apck').forEach(function(b){
+    b.onchange=function(){
+      var key=b.getAttribute('data-key'), id=b.getAttribute('data-id');
+      var st=b.checked?'done':'todo';
+      planSet(key,id,{st:st});
+      var tr=b.closest('tr'), sel=tr.querySelector('.apsel');
+      sel.value=st; sel.className='apsel st-'+st;
+      tr.querySelector('.aptask').classList.toggle('done',b.checked);
+    };
+  });
+  document.querySelectorAll('.apsel').forEach(function(s){
+    s.onchange=function(){
+      var key=s.getAttribute('data-key'), id=s.getAttribute('data-id');
+      planSet(key,id,{st:s.value});
+      s.className='apsel st-'+s.value;
+      var tr=s.closest('tr');
+      tr.querySelector('.apck').checked=(s.value==='done');
+      tr.querySelector('.aptask').classList.toggle('done',s.value==='done');
+    };
+  });
+  document.querySelectorAll('.apin').forEach(function(x){
+    x.oninput=function(){
+      var o={}; o[x.getAttribute('data-f')]=x.value;
+      planSet(x.getAttribute('data-key'),x.getAttribute('data-id'),o);
+    };
+  });
+}
+
+/* ---- แท็บ Monthly Summary ---- */
+function monthPane(){
+  var M=MONTH;
+  var h='';
+
+  /* ---- ก้อนที่ 1 · ค่าโฆษณาสะสมทุกช่องทาง ---- */
+  h+='<div class="card"><div class="sh">'+ic('sum')+' '+M.spendTitle+'</div><div class="ss">'+M.spendSub+'</div>';
+  h+='<div style="background:#F7F9FD;border-left:4px solid #C98A12;border-radius:0 12px 12px 0;padding:14px 17px;margin-bottom:15px">'+
+     '<div style="font-size:34px;font-weight:800;color:#C98A12;letter-spacing:-1px;line-height:1.1">'+M.spendTotal+'</div></div>';
+
+  /* ---- ตารางแยกรายสัปดาห์ ---- */
+  h+='<div class="tw" style="margin-bottom:4px"><table style="min-width:640px"><thead><tr>'+
+     '<th style="text-align:left">สัปดาห์</th>'+
+     M.wkCols.map(function(c){return '<th>'+c+'</th>';}).join('')+
+     '<th>รวมสัปดาห์</th></tr></thead><tbody>';
+  M.wkRows.forEach(function(r){
+    h+='<tr'+(r.wait?' class="wait"':'')+'><td style="text-align:left"><b>'+r.n+'</b>'+(r.r?'<span class="sub">'+r.r+'</span>':'')+'</td>'+
+       r.v.map(function(x){return '<td>'+(x===null?(r.wait?'<span style="color:#C3CDDD">รอข้อมูล</span>':'—'):'฿'+fmt(x,2))+'</td>';}).join('')+
+       '<td><b>'+(r.t===null?'<span style="color:#C3CDDD">—</span>':'฿'+fmt(r.t,2))+'</b></td></tr>';
+  });
+  h+='<tr class="tot"><td style="text-align:left"><b>รวมถึงตอนนี้</b></td>'+
+     M.wkTotal.map(function(x){return '<td><b>฿'+fmt(x,2)+'</b></td>';}).join('')+
+     '<td><b>฿'+fmt(M.wkGrand,2)+'</b></td></tr>';
+  h+='</tbody></table></div></div>';
+
+  /* ---- การ์ดแยกช่องทางของเดือนนี้ ---- */
+  h+='<div class="card"><div class="sh">'+ic('sum')+' '+M.chTitle+'</div><div class="ss">'+M.chSub+'</div>';
+  h+='<div class="mcards">'+M.chCards.map(function(c){
+    return '<div class="mc2" style="--mc:'+c.c+'"><div class="l">'+c.n+'</div>'+
+           '<div class="v">฿'+fmt(c.v,2)+'</div>'+
+           '<div class="p">'+c.pct.toFixed(1)+'% ของเดือนนี้</div>'+
+           '<div class="mbar"><i style="width:'+c.pct+'%"></i></div></div>';
+  }).join('')+'</div></div>';
+
+  /* ---- ค่าโฆษณาย้อนหลังรายเดือน ---- */
+  h+='<div class="card"><div class="sh">'+ic('chart')+' '+M.histTitle+'</div><div class="ss">'+M.histSub+'</div>';
+  h+='<div class="tw"><table style="min-width:760px"><thead><tr><th style="text-align:left">เดือน</th>'+
+     M.histCols.map(function(c){return '<th>'+c+'</th>';}).join('')+
+     '<th>รวมทั้งเดือน</th></tr></thead><tbody>';
+  M.histRows.forEach(function(r){
+    h+='<tr'+(r.now?' class="tot"':'')+'><td style="text-align:left"><b>'+r.m+'</b>'+(r.r?'<span class="sub">'+r.r+'</span>':'')+'</td>'+
+       r.v.map(function(x){return '<td>'+(x===null?'<span style="color:#C3CDDD">—</span>':'฿'+fmt(x,2))+'</td>';}).join('')+
+       '<td><b>฿'+fmt(r.t,2)+'</b></td></tr>';
+  });
+  h+='</tbody></table></div><div class="note">'+M.histNote+'</div></div>';
+  return h;
+}
+
+/* ---- มุมมอง · 0 = รายสัปดาห์ · 1 = สรุปรายเดือน ---- */
+var curTab=0;
+function draw(){
+  /* ---- แถวบนสุด · ช่องทางทั้งหมด + Monthly Summary ---- */
+  var chlist=flatCh(WEEKS[curWeek]);
+  if(curCh>=chlist.length)curCh=0;
+  document.getElementById('chsel').innerHTML=
+    chlist.map(function(c,i){
+      return '<button class="cbtn'+(curTab===0&&i===curCh?' on':'')+'" data-c="'+i+'" style="--cc:'+c.color+'">'+ic(c.icon)+' '+c.name+'</button>';
+    }).join('')+
+    '<button class="cbtn msum'+(curTab===1?' on':'')+'" data-m="1" style="--cc:#1F3864">'+ic('sum')+' Monthly Summary</button>';
+  document.querySelectorAll('#chsel .cbtn[data-c]').forEach(function(b){
+    b.onclick=function(){curTab=0;curCh=+b.getAttribute('data-c');draw();window.scrollTo({top:0,behavior:'smooth'});};
+  });
+  document.querySelectorAll('#chsel .cbtn[data-m]').forEach(function(b){
+    b.onclick=function(){curTab=1;draw();window.scrollTo({top:0,behavior:'smooth'});};
+  });
+  document.getElementById('panes').innerHTML='<div class="pane on">'+(curTab===0?weekPane():monthPane())+'</div>';
+  document.getElementById('globalfoot').innerHTML=
+    'เดือนธันวาคม 2569 สัปดาห์ที่ 1 มี 3 ช่องทาง · Shopee WPC BATTERY หยุดยิงแอดแล้ว · <b>ช่วงข้อมูลแต่ละช่องทางไม่เท่ากัน</b> Website WPC และ Shopee LUCK 27 พ.ย.–3 ธ.ค. (7 วัน) · IG ATELIER 27–30 พ.ย. (4 วัน) เพราะรอบจบ 30 พ.ย. และรอบใหม่ 4 ธ.ค. ยังไม่ได้เริ่มยิง จึงอ่านแยกกันเสมอ · Shopee LUCK สัปดาห์นี้คาบ 2 รอบ รอบเก่าจบ 30 พ.ย. รอบใหม่เปิด 1 ธ.ค. · ปฏิทินและ Action Plan อยู่ในแท็บย่อยของแต่ละช่องทาง';
+  if(curTab===0)bindWeek();
+}
+draw();
+
+</script>
+</body>
+</html>
