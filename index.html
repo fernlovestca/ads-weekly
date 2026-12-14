@@ -363,18 +363,24 @@ td.aptask.done{text-decoration:line-through;color:#9AA5B5}
 .csag .exbtn{border-top:1px solid var(--line);background:#FAFBFE;padding:10px 14px;font-size:12px}
 .csag .exbtn:hover{background:#F2F6FC}
 .cskwp{padding:12px 14px 14px;background:#FCFDFF;border-top:1px solid var(--line)}
-.setcw{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.csstats.big{display:grid;grid-template-columns:repeat(4,1fr);gap:13px 0;border-bottom:0;padding:14px 15px}
-.csstats.big .csst{padding-right:12px;margin-right:12px;border-right:1px solid var(--line)}
-.csstats.big .csst:nth-child(4n){border-right:0;margin-right:0;padding-right:0}
-.csstats.big .csst:last-child{border-right:0;margin-right:0;padding-right:0}
-.csstats.big .csst .l{font-size:11px}
-.csstats.big .csst .v{font-size:19px}
-@media(max-width:980px){.setcw{grid-template-columns:1fr}}
-@media(max-width:560px){
- .csstats.big{grid-template-columns:repeat(2,1fr)}
- .csstats.big .csst:nth-child(4n){border-right:1px solid var(--line);margin-right:12px;padding-right:12px}
- .csstats.big .csst:nth-child(2n){border-right:0;margin-right:0;padding-right:0}
+.nbno{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:var(--blue);color:#fff;font-size:11px;font-weight:800;margin-right:8px;flex-shrink:0}
+.gcard{border:1px solid #DDE5F2;border-radius:13px;overflow:hidden;background:#fff;margin-bottom:12px}
+.gcard:last-of-type{margin-bottom:0}
+.gchd{background:linear-gradient(90deg,#F2F6FC,#FAFCFF);border-left:4px solid #A32C63;padding:11px 15px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.gcarea{font-size:10px;font-weight:700;color:#A32C63;background:#FBEAF2;padding:3px 10px;border-radius:20px;white-space:nowrap}
+.gchint{margin-left:auto;font-size:10.5px;color:#9AA5B5;font-weight:500}
+.gcbig{display:grid;grid-template-columns:repeat(5,1fr);padding:13px 15px;border-bottom:1px solid var(--line);background:#FCFDFF}
+.gcbig>div{border-right:1px solid var(--line);padding-right:12px;margin-right:12px}
+.gcbig>div:last-child{border-right:0;margin-right:0;padding-right:0}
+.gcbig .l{font-size:11px;color:var(--muted);font-weight:500;line-height:1.4}
+.gcbig .v{font-size:21px;font-weight:800;color:var(--navy);line-height:1.25;letter-spacing:-.3px}
+.gcbig>div.good .v{color:var(--green)}
+.gcsub{font-size:11px;font-weight:600;color:var(--muted);padding:10px 15px 0}
+.gcard .tw{padding:0 7px 8px}
+@media(max-width:700px){
+ .gcbig{grid-template-columns:repeat(2,1fr);row-gap:13px}
+ .gcbig>div:nth-child(2n),.gcbig>div:last-child{border-right:0;margin-right:0;padding-right:0}
+ .gchint{margin-left:0;width:100%}
 }
 @media(max-width:700px){
  .csagw{padding-left:20px}.csagw:before{left:9px}
@@ -976,30 +982,34 @@ const WEEKS = [
         {l:'ค่าโฆษณา 4 วัน',v:{n:420.24,dec:2,pre:'฿'}}]}],
       note:'งบที่ตั้งไว้ ฿300 ต่อวัน · 4 วันนี้ใช้จริงเฉลี่ยวันละ ฿262.25 ต่ำกว่างบที่ตั้งไว้ · <b>ชุดภูเก็ตใช้งบแค่ 70.0% ของเพดาน</b> ขณะที่ชุดกรุงเทพฯ ใช้เกินเพดานเล็กน้อย · พื้นที่ อายุ และเพศ ดึงจากหน้าข้อมูลเชิงลึกของ Meta'},
 
-     {setcards:true,label:'สรุปรายชุดโฆษณา',tag:'ชุดโฆษณา',
-      sub:'เหลือเฉพาะตัวเลขที่ไม่ได้อยู่ที่อื่นในหน้านี้ · ค่าโฆษณารายชุดดูที่โครงสร้างแคมเปญด้านบน',
+     {setgrp:true,label:'ผลรายชุดโฆษณา · ปลายทางเว็บไซต์',
+      sub:'7–10 ธ.ค. 69 · 4 วัน · 2 ชุดโฆษณา · 4 โฆษณา · <b>ทั้ง 2 ชุดยิงทั้ง 2 โพสต์ ระบบเป็นคนเลือกเองว่าจะเทงบไปที่โพสต์ไหน</b> · <b>การดูแลนดิ้งเพจ</b> นับเฉพาะคนที่กดแล้วหน้าเว็บโหลดจริง',
       sets:[
-       {no:1,n:'ชุดโฆษณา กรุงเทพฯ',hint:'ระบบดันโพสต์ A',s:[
-        {l:'ดูแลนดิ้งเพจ',v:{n:666,dec:0}},
-        {l:'ต้นทุน/การดู',v:{n:0.94,dec:2,pre:'฿'},g:1},
-        {l:'คลิกลิงก์',v:{n:722,dec:0}},
-        {l:'CTR',v:{n:2.97,dec:2,suf:'%'}}]},
-       {no:2,n:'ชุดโฆษณา ภูเก็ต',hint:'ระบบดันโพสต์ B',s:[
-        {l:'ดูแลนดิ้งเพจ',v:{n:315,dec:0}},
-        {l:'ต้นทุน/การดู',v:{n:1.33,dec:2,pre:'฿'}},
-        {l:'คลิกลิงก์',v:{n:345,dec:0}},
-        {l:'CTR',v:{n:2.20,dec:2,suf:'%'}}]}]},
-
-     {blk:{n:'ผลรายโฆษณา · ปลายทางเว็บไซต์',t:'7–10 ธ.ค. 69',b:'4 วัน · 2 ชุดโฆษณา · 4 โฆษณา'},
-      sub:'<b>ทั้ง 2 ชุดยิงทั้ง 2 โพสต์ ระบบเป็นคนเลือกเองว่าจะเทงบไปที่โพสต์ไหน</b> · เรียงตามชุดโฆษณา · <b>การดูแลนดิ้งเพจ</b> นับเฉพาะคนที่กดแล้วหน้าเว็บโหลดจริง',
-      cols:['โฆษณา','ค่าโฆษณา','สัดส่วนงบในชุด','ดูแลนดิ้งเพจ','ต้นทุน/การดู','การแสดงผล','คลิกลิงก์','CTR','เข้าโปรไฟล์ IG'],
-      dirs:[0,'nt','nt','up','dn','nt','up','up','up'],
-      rows:[
-       ['<b>ชุดกรุงเทพฯ</b> · โพสต์ A<a href="https://www.instagram.com/p/DfOaIWHE0d-/" target="_blank" rel="noopener" style="margin-left:9px;font-size:11.5px;font-weight:600;color:#2E5496;text-decoration:none;white-space:nowrap">ดูโพสต์ &#8599;</a><span class="sub">ไฟล์ชื่อ FINAL เก้าอี้ออฟฟิศ · ระบบดันตัวนี้</span>',{n:571.21,dec:2},{n:90.8,dec:1,suf:'%'},{n:602,dec:0},{n:0.95,dec:2},{n:22197,dec:0},{n:655,dec:0},{n:2.95,dec:2,suf:'%'},{n:37,dec:0}],
-       ['<b>ชุดกรุงเทพฯ</b> · โพสต์ B<a href="https://www.instagram.com/p/Dflm8RkmUlK/" target="_blank" rel="noopener" style="margin-left:9px;font-size:11.5px;font-weight:600;color:#2E5496;text-decoration:none;white-space:nowrap">ดูโพสต์ &#8599;</a><span class="sub">ไฟล์ชื่อ Final แต่แก้แบบ Viral</span>',{n:57.55,dec:2},{n:9.2,dec:1,suf:'%'},{n:64,dec:0},{n:0.90,dec:2},{n:2097,dec:0},{n:67,dec:0},{n:3.20,dec:2,suf:'%'},{n:2,dec:0}],
-       ['<b>ชุดภูเก็ต</b> · โพสต์ B<a href="https://www.instagram.com/p/Dflm8RkmUlK/" target="_blank" rel="noopener" style="margin-left:9px;font-size:11.5px;font-weight:600;color:#2E5496;text-decoration:none;white-space:nowrap">ดูโพสต์ &#8599;</a><span class="sub">ไฟล์ชื่อ Final แต่แก้แบบ Viral · ระบบดันตัวนี้</span>',{n:407.66,dec:2},{n:97.0,dec:1,suf:'%'},{n:311,dec:0},{n:1.31,dec:2},{n:15303,dec:0},{n:339,dec:0},{n:2.22,dec:2,suf:'%'},{n:12,dec:0}],
-       ['<b>ชุดภูเก็ต</b> · โพสต์ A<a href="https://www.instagram.com/p/DfOaIWHE0d-/" target="_blank" rel="noopener" style="margin-left:9px;font-size:11.5px;font-weight:600;color:#2E5496;text-decoration:none;white-space:nowrap">ดูโพสต์ &#8599;</a><span class="sub">ไฟล์ชื่อ FINAL เก้าอี้ออฟฟิศ</span>',{n:12.58,dec:2},{n:3.0,dec:1,suf:'%'},{n:4,dec:0},{n:3.15,dec:2},{n:403,dec:0},{n:6,dec:0},{n:1.49,dec:2,suf:'%'},{n:0,dec:0}]],
-      tot:['รวม 4 โฆษณา',{n:1049.00,dec:2},'—',{n:981,dec:0},{n:1.07,dec:2},{n:40000,dec:0},{n:1067,dec:0},{n:2.67,dec:2,suf:'%'},{n:51,dec:0}]}],
+       {no:1,n:'ชุดโฆษณา กรุงเทพฯ',area:'กรุงเทพฯ',hint:'ระบบดันโพสต์ A',
+        big:[{l:'ค่าโฆษณา',v:{n:628.76,dec:2,pre:'฿'}},
+             {l:'ดูแลนดิ้งเพจ',v:{n:666,dec:0}},
+             {l:'ต้นทุน/การดู',v:{n:0.94,dec:2,pre:'฿'},g:1},
+             {l:'คลิกลิงก์',v:{n:722,dec:0}},
+             {l:'CTR',v:{n:2.97,dec:2,suf:'%'}}],
+        table:{minw:880,
+       cols:['โฆษณา','ค่าโฆษณา','สัดส่วนงบในชุด','ดูแลนดิ้งเพจ','ต้นทุน/การดู','การแสดงผล','คลิกลิงก์','CTR','เข้าโปรไฟล์ IG'],
+       dirs:[0,'nt','nt','up','dn','nt','up','up','up'],
+         rows:[
+          ['<b>โพสต์ A</b><a href="https://www.instagram.com/p/DfOaIWHE0d-/" target="_blank" rel="noopener" style="margin-left:9px;font-size:11.5px;font-weight:600;color:#2E5496;text-decoration:none;white-space:nowrap">ดูโพสต์ &#8599;</a><span class="sub">ไฟล์ชื่อ FINAL เก้าอี้ออฟฟิศ · ระบบดันตัวนี้</span>',{n:571.21,dec:2},{n:90.8,dec:1,suf:'%'},{n:602,dec:0},{n:0.95,dec:2},{n:22197,dec:0},{n:655,dec:0},{n:2.95,dec:2,suf:'%'},{n:37,dec:0}],
+          ['<b>โพสต์ B</b><a href="https://www.instagram.com/p/Dflm8RkmUlK/" target="_blank" rel="noopener" style="margin-left:9px;font-size:11.5px;font-weight:600;color:#2E5496;text-decoration:none;white-space:nowrap">ดูโพสต์ &#8599;</a><span class="sub">ไฟล์ชื่อ Final แต่แก้แบบ Viral</span>',{n:57.55,dec:2},{n:9.2,dec:1,suf:'%'},{n:64,dec:0},{n:0.90,dec:2},{n:2097,dec:0},{n:67,dec:0},{n:3.20,dec:2,suf:'%'},{n:2,dec:0}]]}},
+       {no:2,n:'ชุดโฆษณา ภูเก็ต',area:'ภูเก็ต',hint:'ระบบดันโพสต์ B',
+        big:[{l:'ค่าโฆษณา',v:{n:420.24,dec:2,pre:'฿'}},
+             {l:'ดูแลนดิ้งเพจ',v:{n:315,dec:0}},
+             {l:'ต้นทุน/การดู',v:{n:1.33,dec:2,pre:'฿'}},
+             {l:'คลิกลิงก์',v:{n:345,dec:0}},
+             {l:'CTR',v:{n:2.20,dec:2,suf:'%'}}],
+        table:{minw:880,
+       cols:['โฆษณา','ค่าโฆษณา','สัดส่วนงบในชุด','ดูแลนดิ้งเพจ','ต้นทุน/การดู','การแสดงผล','คลิกลิงก์','CTR','เข้าโปรไฟล์ IG'],
+       dirs:[0,'nt','nt','up','dn','nt','up','up','up'],
+         rows:[
+          ['<b>โพสต์ B</b><a href="https://www.instagram.com/p/Dflm8RkmUlK/" target="_blank" rel="noopener" style="margin-left:9px;font-size:11.5px;font-weight:600;color:#2E5496;text-decoration:none;white-space:nowrap">ดูโพสต์ &#8599;</a><span class="sub">ไฟล์ชื่อ Final แต่แก้แบบ Viral · ระบบดันตัวนี้</span>',{n:407.66,dec:2},{n:97.0,dec:1,suf:'%'},{n:311,dec:0},{n:1.31,dec:2},{n:15303,dec:0},{n:339,dec:0},{n:2.22,dec:2,suf:'%'},{n:12,dec:0}],
+          ['<b>โพสต์ A</b><a href="https://www.instagram.com/p/DfOaIWHE0d-/" target="_blank" rel="noopener" style="margin-left:9px;font-size:11.5px;font-weight:600;color:#2E5496;text-decoration:none;white-space:nowrap">ดูโพสต์ &#8599;</a><span class="sub">ไฟล์ชื่อ FINAL เก้าอี้ออฟฟิศ</span>',{n:12.58,dec:2},{n:3.0,dec:1,suf:'%'},{n:4,dec:0},{n:3.15,dec:2},{n:403,dec:0},{n:6,dec:0},{n:1.49,dec:2,suf:'%'},{n:0,dec:0}]]}}],
+      note:'<b>รวมทั้ง 2 ชุด</b> · ค่าโฆษณา ฿1,049.00 · ดูแลนดิ้งเพจ 981 ครั้ง · ต้นทุน/การดู ฿1.07 · การแสดงผล 40,000 ครั้ง · คลิกลิงก์ 1,067 ครั้ง · CTR 2.67% · เข้าโปรไฟล์ IG 51 ครั้ง'}],
 
     changes:[['7 ธ.ค.','<b>เริ่มรอบใหม่ ATL ธ.ค.69 · 7–31 ธ.ค.</b> 1 แคมเปญ 2 ชุดโฆษณา งบ ฿150 ต่อวันต่อชุด รวม ฿300 · <b>เปลี่ยนมาใช้ 2 โพสต์ใหม่</b> โพสต์ A (FINAL เก้าอี้ออฟฟิศ) และ โพสต์ B (Final แต่แก้แบบ Viral)','<b>แยกชุดตามพื้นที่</b> ชุดหนึ่งกรุงเทพฯ อีกชุดภูเก็ต · ทั้ง 2 ชุดยิงทั้ง 2 โพสต์ ระบบเลือกดันเอง ชุดกรุงเทพฯ ดันโพสต์ A และชุดภูเก็ตดันโพสต์ B · วันที่ 1–6 ธ.ค. ค่าโฆษณา ฿0']],
 
@@ -1189,17 +1199,24 @@ function statStrip(arr,cls){
            '<div class="v">'+(typeof s.v==='string'?s.v:vtxt(s.v))+'</div></div>';
   }).join('')+'</div>';
 }
-function setCardsHTML(t){
+function setGroupHTML(t){
   var h='<div class="sec"><div class="sh">'+ic('chart')+' '+t.label+'</div>';
   if(t.sub)h+='<div class="ss">'+t.sub+'</div>';
-  h+='<div class="setcw">'+t.sets.map(function(a){
-    return '<div class="cstr"><div class="cshd">'+
-      (a.no?'<span class="blkno">'+a.no+'</span>':'')+
+  h+=t.sets.map(function(a){
+    var big=a.big.map(function(b){
+      return '<div'+(b.g?' class="good"':'')+'><div class="l">'+b.l+'</div>'+
+             '<div class="v">'+(typeof b.v==='string'?b.v:vtxt(b.v))+'</div></div>';
+    }).join('');
+    return '<div class="gcard"><div class="gchd">'+
+      '<span class="nbno">'+a.no+'</span>'+
       '<span class="csnm">'+a.n+'</span>'+
-      '<span class="cstag">'+(t.tag||'ชุดโฆษณา')+'</span>'+
-      (a.hint?'<span class="csagsame">'+a.hint+'</span>':'')+
-      '</div>'+statStrip(a.s,'csstats big')+'</div>';
-  }).join('')+'</div>';
+      (a.area?'<span class="gcarea">'+a.area+'</span>':'')+
+      (a.hint?'<span class="gchint">'+a.hint+'</span>':'')+'</div>'+
+      '<div class="gcbig">'+big+'</div>'+
+      '<div class="gcsub">'+(a.tsub||'แยกเป็นรายโพสต์ในชุดนี้')+'</div>'+
+      tableGrid(a.table)+hintLine(a.table)+'</div>';
+  }).join('');
+  if(t.note)h+='<div class="note" style="margin-top:12px">'+t.note+'</div>';
   return h+'</div>';
 }
 function structHTML(t){
@@ -1388,7 +1405,7 @@ function channelHTML(ch){
     d=igPlanHTML(ch.igplan,ch.key);
   } else {
     d=kpiRow(ch)+vsHTML(ch.vs);
-    (ch.tables||[]).forEach(function(t){d+=(t.struct?structHTML(t):t.setcards?setCardsHTML(t):tableHTML(t));});
+    (ch.tables||[]).forEach(function(t){d+=(t.struct?structHTML(t):t.setgrp?setGroupHTML(t):tableHTML(t));});
     if(ch.changes&&ch.changes.length){
       d+='<div class="sec"><div class="sh">'+ic('cal')+' สิ่งที่ปรับระหว่างสัปดาห์</div><div class="tw"><table class="chg" style="min-width:700px"><thead><tr><th style="width:92px">วันที่</th><th style="text-align:left">การเปลี่ยนแปลง</th><th style="text-align:left">ผลที่ตามมา</th></tr></thead><tbody>'+
         ch.changes.map(function(c){return '<tr><td><b>'+c[0]+'</b></td>'+
